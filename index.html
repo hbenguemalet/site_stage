@@ -118,6 +118,8 @@
     <p><span id="s-maj">Liste mise à jour récemment</span> · Tes choix restent sur cet appareil</p>
     <div class="s-sauve">
       <button class="s-lien" id="s-export" type="button">⤓ Sauvegarder mes choix</button>
+      <button class="s-lien" id="s-copier-code" type="button">⧉ Copier mon code</button>
+      <button class="s-lien" id="s-coller-code" type="button">⤒ Coller un code</button>
       <label class="s-lien">⤒ Importer une sauvegarde<input type="file" id="s-import" accept="application/json,.json" hidden></label>
       <button class="s-lien" id="s-csv" type="button">▦ Exporter mes candidatures (CSV)</button>
     </div>
@@ -149,7 +151,7 @@
 </div>
 
 <script src="offres.js"></script>
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 <script>if("serviceWorker"in navigator)addEventListener("load",function(){navigator.serviceWorker.register("sw.js")})</script>
 </body>
 </html>

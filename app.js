@@ -121,7 +121,42 @@ var SITE = {
     var lu = JSON.parse(localStorage.getItem(SITE.cle) || "null");
     if (lu) memo = Object.assign(memo, lu);
   } catch (e) { /* navigation privée : on repart de zéro */ }
-  function sauver() { try { localStorage.setItem(SITE.cle, JSON.stringify(memo)); } catch (e) { /* tant pis */ } }
+  function sauver() { try { localStorage.setItem(SITE.cle, JSON.stringify(memo)); } catch (e) { /* tant pis */ } miroir(); }
+
+  // ---------- sauvegarde de secours ----------
+  // Le navigateur peut vider le localStorage (Safari après quelques jours sans visite, nettoyage du stockage).
+  // Chaque changement est donc recopié dans IndexedDB (+ une copie par jour, 7 jours), et le stockage est
+  // demandé « persistant » pour que le navigateur ne le supprime pas. Si la mémoire démarre vide alors
+  // qu'une copie existe, les choix sont restaurés tout seuls (voir la fin du fichier).
+  var IDB_NOM = "memoire:" + SITE.cle, tMiroir = null;
+  function idb(mode, fn) {
+    return new Promise(function (ok, ko) {
+      try {
+        var r = indexedDB.open(IDB_NOM, 1);
+        r.onupgradeneeded = function () { r.result.createObjectStore("kv"); };
+        r.onerror = function () { ko(r.error); };
+        r.onsuccess = function () {
+          var db = r.result, tx = db.transaction("kv", mode), res = fn(tx.objectStore("kv"));
+          tx.oncomplete = function () { db.close(); ok(res && res.result); };
+          tx.onerror = tx.onabort = function () { db.close(); ko(tx.error); };
+        };
+      } catch (e) { ko(e); }
+    });
+  }
+  function miroir() {
+    if (!window.indexedDB || tMiroir) return;
+    tMiroir = setTimeout(function () {
+      tMiroir = null;
+      if (!Object.keys(memo.statuts).length) return;   // jamais écraser une copie par un état vide
+      var copie = JSON.parse(JSON.stringify(memo)), jour = new Date().toISOString().slice(0, 10);
+      idb("readwrite", function (st) {
+        st.put(copie, "courant"); st.put(copie, "jour:" + jour);
+        var k = st.getAllKeys();
+        k.onsuccess = function () { k.result.filter(function (x) { return /^jour:/.test(x); }).sort().slice(0, -7).forEach(function (x) { st.delete(x); }); };
+      }).catch(function () { /* pas d'IndexedDB (navigation privée) : tant pis */ });
+    }, 700);
+  }
+  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) { /* tant pis */ }
   var prefs = memo.prefs;
   if (!prefs.objectif) prefs.objectif = SITE.objectifDefaut;
   if (!prefs.tri) prefs.tri = "pertinence";
@@ -923,6 +958,37 @@ var SITE = {
     setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
   }
   var aujourdhui = new Date().toISOString().slice(0, 10);
+  // Fusionne une sauvegarde (fichier ou code) dans la mémoire ; rend le nombre d'offres suivies.
+  function fusionner(m) {
+    ["statuts", "verif", "notes", "fiches", "vues"].forEach(function (k) { memo[k] = Object.assign({}, memo[k], m[k] || {}); });
+    sauver();
+    return Object.keys(m.statuts || {}).length;
+  }
+  // Code à copier-coller : sert à passer les choix de Safari à l'app installée (stockages séparés sur iPhone).
+  function codeSauvegarde() {
+    var m = {}; ["statuts", "verif", "notes", "fiches", "vues"].forEach(function (k) { m[k] = memo[k]; });
+    return "memo1:" + btoa(unescape(encodeURIComponent(JSON.stringify({ site: SITE.cle, memo: m }))));
+  }
+  function lireCode(t) {
+    var d = JSON.parse(decodeURIComponent(escape(atob(String(t).trim().replace(/^memo1:/, "")))));
+    if (!d.memo || d.site !== SITE.cle) throw new Error("code");
+    return d.memo;
+  }
+  if ($("s-copier-code")) $("s-copier-code").addEventListener("click", function () {
+    var code = codeSauvegarde();
+    var ok = function () { toast("Code copié. Ouvre l'autre version du site (Safari ou l'app) et appuie sur « Coller un code »."); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(ok, function () { window.prompt("Copie ce code :", code); });
+    else window.prompt("Copie ce code :", code);
+  });
+  if ($("s-coller-code")) $("s-coller-code").addEventListener("click", function () {
+    var t = window.prompt("Colle ici le code de sauvegarde copié depuis l'autre version du site :");
+    if (!t) return;
+    try {
+      var n = fusionner(lireCode(t));
+      toast("Choix retrouvés : " + pluriel(n, "offre") + ". Rechargement…");
+      setTimeout(function () { location.reload(); }, 900);
+    } catch (e) { toast("Ce code n'est pas valide pour cette page."); }
+  });
   $("s-export").addEventListener("click", function () {
     telecharger("mes-" + T.des + "-" + aujourdhui + ".json", JSON.stringify({ site: SITE.cle, date: aujourdhui, memo: memo }, null, 1), "application/json");
     toast("Sauvegarde téléchargée. Importe-la sur un autre appareil pour retrouver tes choix.");
@@ -934,9 +1000,8 @@ var SITE = {
       try {
         var d = JSON.parse(lecteur.result);
         if (!d.memo || d.site !== SITE.cle) throw new Error("fichier");
-        ["statuts", "verif", "notes", "fiches", "vues"].forEach(function (k) { memo[k] = Object.assign({}, memo[k], d.memo[k] || {}); });
-        sauver();
-        toast("Choix importés : " + pluriel(Object.keys(d.memo.statuts || {}).length, "offre") + ". Rechargement…");
+        var n = fusionner(d.memo);
+        toast("Choix importés : " + pluriel(n, "offre") + ". Rechargement…");
         setTimeout(function () { location.reload(); }, 900);
       } catch (e) { toast("Ce fichier n'est pas une sauvegarde de cette page."); }
     };
@@ -989,6 +1054,25 @@ var SITE = {
     var opt = document.querySelector('#s-tri option[value="competences"]');   // ancien libellé, plus utilisé
     if (opt) opt.remove();
   }
+  // ---------- restauration automatique ----------
+  // Mémoire vide alors qu'une copie de secours existe : le navigateur a vidé le localStorage. On remet tout.
+  var standalone = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone;
+  if (!Object.keys(memo.statuts).length && window.indexedDB) {
+    idb("readonly", function (st) { return st.get("courant"); }).then(function (c) {
+      if (c && c.statuts && Object.keys(c.statuts).length) {
+        memo = Object.assign(memo, c); sauver();
+        try { sessionStorage.setItem("memo-restauree", String(Object.keys(c.statuts).length)); } catch (e) { /* tant pis */ }
+        location.reload();
+      } else if (standalone) {
+        toast("Page ouverte comme une app : ses choix sont séparés de ceux de Safari. Dans Safari, appuie sur « Copier mon code », puis ici sur « Coller un code ».");
+      }
+    }).catch(function () { /* tant pis */ });
+  }
+  try {
+    var restauree = sessionStorage.getItem("memo-restauree");
+    if (restauree) { sessionStorage.removeItem("memo-restauree"); toast("Tes choix ont été retrouvés (" + pluriel(+restauree, "offre") + " suivie" + (+restauree > 1 ? "s" : "") + ")."); }
+  } catch (e) { /* tant pis */ }
+  miroir();   // première copie de secours, même sans nouveau choix
 
   afficher();
 })();
