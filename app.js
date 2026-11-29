@@ -980,6 +980,13 @@ var SITE = {
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(ok, function () { window.prompt("Copie ce code :", code); });
     else window.prompt("Copie ce code :", code);
   });
+  // Android / mobiles : la feuille de partage envoie la sauvegarde vers Keep, WhatsApp, Drive, un e-mail… (copie hors de l'appareil)
+  if ($("s-partager-code") && navigator.share) {
+    $("s-partager-code").hidden = false;
+    $("s-partager-code").addEventListener("click", function () {
+      navigator.share({ title: "Sauvegarde de mes choix", text: codeSauvegarde() }).catch(function () { /* annulé */ });
+    });
+  }
   if ($("s-coller-code")) $("s-coller-code").addEventListener("click", function () {
     var t = window.prompt("Colle ici le code de sauvegarde copié depuis l'autre version du site :");
     if (!t) return;
