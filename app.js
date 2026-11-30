@@ -853,10 +853,41 @@ var SITE = {
   function choisirVue(v) {
     vue = v; curseur = -1;
     document.querySelectorAll(".s-onglet").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.vue === v); });
-    afficher();
+    var m = v === "masters";
+    $("s-bloc-offres").hidden = m; $("s-masters").hidden = !m;
+    if (m) afficherMasters(); else afficher();
   }
   document.querySelectorAll(".s-onglet").forEach(function (b) {
     b.addEventListener("click", function () { choisirVue(b.dataset.vue); });
+  });
+  // ---------- masters (liste fixe : masters.js) ----------
+  var villeMasters = "";
+  function afficherMasters() {
+    var zone = $("s-masters-liste"); zone.textContent = "";
+    ((window.MASTERS || {}).filieres || []).forEach(function (f) {
+      var items = f.masters.filter(function (m) { return !villeMasters || m.ville === villeMasters; });
+      var sec = el("section", "s-masters-filiere");
+      sec.appendChild(el("h2", "s-h2", f.titre + " (" + items.length + ")"));
+      if (f.note) sec.appendChild(el("p", "s-aide", f.note));
+      var ul = el("ul", "s-masters-ul");
+      items.forEach(function (m) {
+        var li = el("li", "s-master");
+        var a = el("a", "s-master-titre", m.nom); a.href = m.url; a.target = "_blank"; a.rel = "noopener";
+        li.appendChild(a);
+        li.appendChild(el("p", "s-master-meta", m.ecole + " · " + m.ville + (m.rythme ? " · " + m.rythme : "")));
+        if (m.detail) li.appendChild(el("p", "s-master-detail", m.detail));
+        ul.appendChild(li);
+      });
+      if (!items.length) ul.appendChild(el("li", "s-master", "Rien de repéré pour cette ville, pour l'instant."));
+      sec.appendChild(ul); zone.appendChild(sec);
+    });
+  }
+  document.querySelectorAll(".s-filtre-m").forEach(function (b) {
+    b.addEventListener("click", function () {
+      villeMasters = b.dataset.mville;
+      document.querySelectorAll(".s-filtre-m").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+      afficherMasters();
+    });
   });
   function groupe(attr) {
     var zone = document.querySelectorAll(".s-filtre[data-" + attr + "]");
@@ -935,7 +966,8 @@ var SITE = {
     if (k === "Escape") { $("s-aide-clavier").hidden = true; return; }
     if (k === "?") { $("s-aide-clavier").hidden = !$("s-aide-clavier").hidden; return; }
     if (k === "/") { e.preventDefault(); $("s-cherche").focus(); return; }
-    if (k >= "1" && k <= "4") { choisirVue(["trier", "interesse", "postule", "ecarte"][k - 1]); return; }
+    if (k >= "1" && k <= "5") { choisirVue(["trier", "interesse", "postule", "ecarte", "masters"][k - 1]); return; }
+    if (vue === "masters") return;
     if (k === "j" || k === "ArrowDown" && curseur >= 0) { if (n) { e.preventDefault(); curseur = Math.min(n - 1, curseur + 1); marquerCurseur(true); } return; }
     if (k === "k" || k === "ArrowUp" && curseur >= 0) { if (n) { e.preventDefault(); curseur = Math.max(0, curseur - 1); marquerCurseur(true); } return; }
     o = offreCurseur(); c = cartes()[curseur];

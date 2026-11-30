@@ -37,7 +37,7 @@
   top: env(safe-area-inset-top, 0px);
   z-index: 5;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 4px;
   padding: 4px;
   margin: 0 0 12px;
@@ -413,3 +413,14 @@ kbd{ display: inline-block; min-width: 22px; padding: .1em .45em; border-radius:
 .s-pq--mid::before{ content: "◐"; color: #b9831f; }
 .s-pq--non::before{ content: "✕"; color: var(--s-rouge); }
 @media (prefers-reduced-motion: no-preference){ .s-pq:not([hidden]){ animation: s-entre .25s ease-out both; } }
+
+/* ---- onglet Masters ---- */
+.s-masters-filtres{ margin: 10px 0 14px; }
+.s-masters-filiere{ margin: 0 0 22px; }
+.s-masters-ul{ list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.s-master{ padding: 12px 14px; border-radius: 14px; background: var(--s-surface); box-shadow: 0 0 0 1px var(--a-frame-edge); }
+.s-master p{ margin: 2px 0 0; }
+.s-master-titre{ font-weight: 700; color: var(--a-accent-deep); }
+.s-master-meta{ font-size: 13px; color: var(--a-ink-soft); }
+.s-master-detail{ font-size: 13px; }
+html[data-theme="dark"] .s-master-titre{ color: var(--a-accent-soft); }
