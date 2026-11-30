@@ -17,7 +17,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23b9687a'/><path d='M8 22V14M14 22V9M20 22V17M26 22V11' stroke='%23fff' stroke-width='3' stroke-linecap='round'/></svg>">
 <script>try{var t=localStorage.getItem("theme:stages-design:v1");if(!t&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="theme.css?v=4">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 
@@ -63,15 +63,19 @@
       </details>
     </section>
 
+    <nav class="s-sections" aria-label="Sections">
+      <button class="s-section" data-section="stages" aria-pressed="true">Stages</button>
+      <button class="s-section" data-section="masters" aria-pressed="false">Masters</button>
+    </nav>
+
+    <div id="s-bloc-offres">
     <nav class="s-onglets" aria-label="Mes listes">
       <button class="s-onglet" data-vue="trier" aria-pressed="true">À trier <span class="s-compte" id="n-trier"></span></button>
       <button class="s-onglet" data-vue="interesse" aria-pressed="false">Gardées <span class="s-compte" id="n-interesse"></span></button>
       <button class="s-onglet" data-vue="postule" aria-pressed="false">Postulé <span class="s-compte" id="n-postule"></span></button>
       <button class="s-onglet" data-vue="ecarte" aria-pressed="false">Écartées <span class="s-compte" id="n-ecarte"></span></button>
-      <button class="s-onglet" data-vue="masters" aria-pressed="false">Masters</button>
     </nav>
 
-    <div id="s-bloc-offres">
     <div class="s-filtres" role="group" aria-label="Filtres">
       <div class="s-defile">
       <div class="s-groupe" role="group" aria-label="Ville">
@@ -116,7 +120,7 @@
     </div>
 
     <section id="s-masters" hidden>
-      <p class="s-aide">Masters repérés à Lille et à Paris, en deux filières. Vérifie dates, conditions d'accès et alternance sur le site de chaque école.</p>
+      <p class="s-aide">Masters repérés à Lille et à Paris, en deux filières. Les écoles privées ne sont pas sur Mon Master : leurs places viennent de leur site quand elles y figurent. Vérifie le reste sur la page de chaque master.</p>
       <div class="s-groupe s-masters-filtres" role="group" aria-label="Ville des masters">
         <button class="a-chip s-filtre-m" data-mville="" aria-pressed="true">Lille et Paris</button>
         <button class="a-chip s-filtre-m" data-mville="Lille" aria-pressed="false">Lille</button>
@@ -156,7 +160,7 @@
       <dt><kbd>x</kbd></dt><dd>Écarter</dd>
       <dt><kbd>p</kbd></dt><dd>J'ai postulé (dans « Gardées »)</dd>
       <dt><kbd>u</kbd></dt><dd>Remettre en arrière</dd>
-      <dt><kbd>1</kbd>–<kbd>5</kbd></dt><dd>Changer d'onglet</dd>
+      <dt><kbd>1</kbd>–<kbd>4</kbd></dt><dd>Changer d'onglet</dd>
       <dt><kbd>/</kbd></dt><dd>Chercher</dd>
       <dt><kbd>?</kbd></dt><dd>Afficher / cacher cette aide</dd>
     </dl>
@@ -166,7 +170,7 @@
 
 <script src="offres.js"></script>
 <script src="masters.js"></script>
-<script src="app.js?v=7"></script>
+<script src="app.js?v=8"></script>
 <script>if("serviceWorker"in navigator)addEventListener("load",function(){navigator.serviceWorker.register("sw.js")})</script>
 </body>
 </html>
