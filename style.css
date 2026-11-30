@@ -37,7 +37,7 @@
   top: env(safe-area-inset-top, 0px);
   z-index: 5;
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 4px;
   padding: 4px;
   margin: 0 0 12px;
@@ -424,3 +424,7 @@ kbd{ display: inline-block; min-width: 22px; padding: .1em .45em; border-radius:
 .s-master-meta{ font-size: 13px; color: var(--a-ink-soft); }
 .s-master-detail{ font-size: 13px; }
 html[data-theme="dark"] .s-master-titre{ color: var(--a-accent-soft); }
+.s-master-places{ font-size: 13px; font-weight: 700; }
+.s-sections{ display: flex; gap: 6px; margin: 0 0 12px; }
+.s-section{ flex: 1; appearance: none; border: 0; border-radius: 12px; padding: .7em; font: inherit; font-weight: 800; cursor: pointer; color: var(--a-ink); background: var(--s-surface); box-shadow: 0 0 0 1px var(--a-frame-edge); }
+.s-section[aria-pressed="true"]{ color: #fff; background: var(--a-accent-deep); }
