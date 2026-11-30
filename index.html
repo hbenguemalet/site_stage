@@ -17,7 +17,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23b9687a'/><path d='M8 22V14M14 22V9M20 22V17M26 22V11' stroke='%23fff' stroke-width='3' stroke-linecap='round'/></svg>">
 <script>try{var t=localStorage.getItem("theme:stages-design:v1");if(!t&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="theme.css?v=4">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
@@ -125,6 +125,7 @@
         <button class="a-chip s-filtre-m" data-mville="" aria-pressed="true">Lille et Paris</button>
         <button class="a-chip s-filtre-m" data-mville="Lille" aria-pressed="false">Lille</button>
         <button class="a-chip s-filtre-m" data-mville="Paris" aria-pressed="false">Paris</button>
+        <button class="a-chip s-filtre-alt" id="s-filtre-alt" aria-pressed="false">En alternance seulement</button>
       </div>
       <div id="s-masters-liste"></div>
     </section>
@@ -170,7 +171,7 @@
 
 <script src="offres.js"></script>
 <script src="masters.js"></script>
-<script src="app.js?v=8"></script>
+<script src="app.js?v=9"></script>
 <script>if("serviceWorker"in navigator)addEventListener("load",function(){navigator.serviceWorker.register("sw.js")})</script>
 </body>
 </html>

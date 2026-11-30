@@ -869,11 +869,11 @@ var SITE = {
     b.addEventListener("click", function () { choisirSection(b.dataset.section); });
   });
   // ---------- masters (liste fixe : masters.js) ----------
-  var villeMasters = "";
+  var villeMasters = "", seulementAlt = false;
   function afficherMasters() {
     var zone = $("s-masters-liste"); zone.textContent = "";
     ((window.MASTERS || {}).filieres || []).forEach(function (f) {
-      var items = f.masters.filter(function (m) { return !villeMasters || m.ville === villeMasters; });
+      var items = f.masters.filter(function (m) { return (!villeMasters || m.ville === villeMasters) && (!seulementAlt || m.alternance === "oui" || m.alternance === "possible"); });
       var sec = el("section", "s-masters-filiere");
       sec.appendChild(el("h2", "s-h2", f.titre + " (" + items.length + ")"));
       if (f.note) sec.appendChild(el("p", "s-aide", f.note));
@@ -883,6 +883,7 @@ var SITE = {
         var a = el("a", "s-master-titre", m.nom); a.href = m.url; a.target = "_blank"; a.rel = "noopener";
         li.appendChild(a);
         li.appendChild(el("p", "s-master-meta", m.ecole + " · " + m.ville + (m.rythme ? " · " + m.rythme : "")));
+        if (m.alternance === "oui" || m.alternance === "possible") li.appendChild(el("p", "s-master-alt", m.alternance === "oui" ? "✓ En alternance" : "✓ Alternance possible"));
         li.appendChild(el("p", "s-master-places", "Places l'an dernier : " + (m.places || "non communiqué")));
         if (m.detail) li.appendChild(el("p", "s-master-detail", m.detail));
         ul.appendChild(li);
@@ -891,6 +892,9 @@ var SITE = {
       sec.appendChild(ul); zone.appendChild(sec);
     });
   }
+  $("s-filtre-alt").addEventListener("click", function () {
+    seulementAlt = !seulementAlt; this.setAttribute("aria-pressed", seulementAlt); afficherMasters();
+  });
   document.querySelectorAll(".s-filtre-m").forEach(function (b) {
     b.addEventListener("click", function () {
       villeMasters = b.dataset.mville;
