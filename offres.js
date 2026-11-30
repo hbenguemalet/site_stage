@@ -3,6 +3,25 @@ window.STAGES = {
  "date": "2026-11-30",
  "meilleures": [
   {
+   "titre": "Graphiste / Assistant designer graphique en stage F/H",
+   "entreprise": "Monoprix",
+   "lieu": "Courbevoie (92)",
+   "url": "https://fr.indeed.com/viewjob?jk=3e14bdc7d228d9d2",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 80,
+   "vu": "2026-11-30T22:36:29+00:00",
+   "premiere": "2026-11-30T22:36:29+00:00"
+  },
+  {
    "titre": "Stagiaire designer ux-ui - télétravail",
    "entreprise": "Safe",
    "lieu": "Paris (75)",
@@ -18,7 +37,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-11-30T16:23:20+00:00",
+   "vu": "2026-11-30T22:36:29+00:00",
    "premiere": "2026-11-28T18:57:45+00:00"
   },
   {
@@ -37,7 +56,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-11-30T16:23:20+00:00",
+   "vu": "2026-11-30T22:36:29+00:00",
    "premiere": "2026-11-26T23:54:46+00:00"
   },
   {
@@ -113,7 +132,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-11-30T16:23:20+00:00",
+   "vu": "2026-11-30T22:36:29+00:00",
    "premiere": "2026-11-25T22:21:19+00:00"
   },
   {
@@ -132,7 +151,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-11-30T16:23:20+00:00",
+   "vu": "2026-11-30T22:36:29+00:00",
    "premiere": "2026-11-24T17:45:07+00:00"
   },
   {
@@ -189,7 +208,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-11-30T16:23:20+00:00",
+   "vu": "2026-11-30T22:36:29+00:00",
    "premiere": "2026-11-28T18:57:45+00:00"
   },
   {
@@ -208,7 +227,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-11-30T16:23:20+00:00",
+   "vu": "2026-11-30T22:36:29+00:00",
    "premiere": "2026-11-26T23:54:46+00:00"
   },
   {
@@ -227,7 +246,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-11-30T16:23:20+00:00",
+   "vu": "2026-11-30T22:36:29+00:00",
    "premiere": "2026-11-24T17:45:07+00:00"
   },
   {
@@ -284,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-11-30T16:00:14+00:00",
+   "vu": "2026-11-30T22:36:29+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -303,7 +322,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-11-30T16:00:14+00:00",
+   "vu": "2026-11-30T22:36:29+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
