@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "meilleures": [
   {
    "titre": "Stagiaire designer ux-ui - télétravail",
@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-11-29T17:52:05+00:00",
+   "vu": "2026-11-30T00:15:35+00:00",
    "premiere": "2026-11-28T18:57:45+00:00"
   },
   {
@@ -37,7 +37,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-11-29T17:52:05+00:00",
+   "vu": "2026-11-30T00:15:35+00:00",
    "premiere": "2026-11-26T23:54:46+00:00"
   },
   {
@@ -113,7 +113,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-11-29T17:52:05+00:00",
+   "vu": "2026-11-30T00:15:35+00:00",
    "premiere": "2026-11-25T22:21:19+00:00"
   },
   {
@@ -132,7 +132,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-11-29T17:52:05+00:00",
+   "vu": "2026-11-30T00:15:35+00:00",
    "premiere": "2026-11-24T17:45:07+00:00"
   },
   {
@@ -189,7 +189,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-11-29T17:52:05+00:00",
+   "vu": "2026-11-30T00:15:35+00:00",
    "premiere": "2026-11-28T18:57:45+00:00"
   },
   {
@@ -208,7 +208,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-11-29T17:52:05+00:00",
+   "vu": "2026-11-30T00:15:35+00:00",
    "premiere": "2026-11-26T23:54:46+00:00"
   },
   {
@@ -227,7 +227,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-11-29T17:52:05+00:00",
+   "vu": "2026-11-30T00:15:35+00:00",
    "premiere": "2026-11-24T17:45:07+00:00"
   },
   {
@@ -284,7 +284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-11-29T17:52:05+00:00",
+   "vu": "2026-11-30T00:15:35+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -303,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-11-29T17:52:05+00:00",
+   "vu": "2026-11-30T00:15:35+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
