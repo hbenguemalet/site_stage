@@ -9,16 +9,16 @@ window.MASTERS = { filieres: [
     ] },
   { titre: "Direction artistique",
     masters: [
-      { nom: "Master of Fine Arts, Direction artistique", ecole: "e-artsup", ville: "Lille", rythme: "2 ans · bac+3 requis", url: "https://diplomeo.com/diplomes/114628", detail: "Admission sur dossier, épreuves et entretien." },
-      { nom: "Mastère Direction artistique (M1 / M2)", ecole: "Ynov Création & Digital Design", ville: "Lille", rythme: "bac+5 RNCP", url: "https://diplomeo.com/diplomes/213635", detail: "Direction artistique de projets en graphisme digital." },
-      { nom: "Mastère Directeur artistique graphique", ecole: "ESDAC", ville: "Lille", rythme: "2 ans · bac+3 requis", url: "https://diplomeo.com/diplomes/115892" },
-      { nom: "Mastère Direction artistique (design graphique, web & UX)", ecole: "Efficom Design School", ville: "Lille", url: "https://diplomeo.com/diplomes/174420" },
-      { nom: "Mastère 1 Direction artistique (UX/UI)", ecole: "École de Condé", ville: "Lille", rythme: "alternance", url: "https://www.ecoles-conde.com/" },
-      { nom: "Master Direction artistique", ecole: "Brassart", ville: "Lille", rythme: "campus ou alternance", url: "https://brassart.fr/en/programs/master-degree-graphic-design-multimedia" },
-      { nom: "Master of Fine Arts, Direction artistique", ecole: "e-artsup", ville: "Paris", rythme: "bac+5", url: "https://diplomeo.com/diplomes/114571" },
-      { nom: "Master Direction artistique", ecole: "Penninghen (ESAG)", ville: "Paris", rythme: "bac+5 · temps plein", url: "https://diplomeo.com/diplomes/121837", detail: "Formation reconnue par l'État." },
-      { nom: "Mastère 1 Directeur artistique", ecole: "CIFACOM", ville: "Paris", rythme: "alternance", url: "https://www.cifacom.com/" },
-      { nom: "Mastère 2 Direction artistique", ecole: "Ynov Création & Digital Design", ville: "Paris", rythme: "1 an", url: "https://diplomeo.com/diplomes/213639" },
-      { nom: "Master Direction artistique", ecole: "Brassart", ville: "Paris", rythme: "campus ou alternance", url: "https://brassart.fr/" }
+      { nom: "Master of Fine Arts, Direction artistique", ecole: "e-artsup", ville: "Lille", rythme: "2 ans · bac+3 requis", url: "https://www.e-artsup.net/formations/mastere-design-communication/", places: "non publié par l'école (promos volontairement limitées)", detail: "Admission sur dossier, épreuves et entretien." },
+      { nom: "Mastère Direction artistique (M1 / M2)", ecole: "Ynov Création & Digital Design", ville: "Lille", rythme: "bac+5 RNCP", url: "https://www.ynov.com/formations/creation-digital-design/mastere-direction-artistique", places: "non publié par l'école", detail: "Direction artistique de projets en graphisme digital." },
+      { nom: "Mastère Directeur artistique graphique", ecole: "ESDAC", ville: "Lille", rythme: "2 ans · bac+3 requis", url: "https://diplomeo.com/diplomes/115892", places: "non trouvé : site officiel introuvable" },
+      { nom: "Mastère Direction artistique (design graphique, web & UX)", ecole: "Efficom Design School", ville: "Lille", url: "https://www.efficom.fr/formation/mastere-direction-artistique-option-design-graphique/", places: "non publié par l'école" },
+      { nom: "Mastère 1 Direction artistique (UX/UI)", ecole: "École de Condé", ville: "Lille", rythme: "alternance", url: "https://ecoles-conde.com/mastere-direction-artistique-strategies-creatives-lille/", places: "non publié par l'école" },
+      { nom: "Master Direction artistique", ecole: "Brassart", ville: "Lille", rythme: "campus ou alternance", url: "https://www.brassart.fr/en/programs/master-degree-graphic-design-multimedia", places: "non publié par l'école" },
+      { nom: "Master of Fine Arts, Direction artistique", ecole: "e-artsup", ville: "Paris", rythme: "bac+5", url: "https://www.e-artsup.net/formations/mastere-design-communication/", places: "non publié par l'école (promos volontairement limitées)" },
+      { nom: "Master Direction artistique", ecole: "Penninghen (ESAG)", ville: "Paris", rythme: "bac+5 · temps plein", url: "https://www.penninghen.fr/formation/direction-artistique", places: "60 places par an en direction artistique (site de l'école)", detail: "Formation reconnue par l'État." },
+      { nom: "Mastère 1 Directeur artistique", ecole: "CIFACOM", ville: "Paris", rythme: "alternance", url: "https://www.cifacom.com/ecole-graphisme/mastere-directeur-artistique", places: "non publié par l'école (15 places pour la 1re promo, en 2013)" },
+      { nom: "Mastère 2 Direction artistique", ecole: "Ynov Création & Digital Design", ville: "Paris", rythme: "1 an", url: "https://www.ynov.com/formations/creation-digital-design/mastere-direction-artistique", places: "non publié par l'école" },
+      { nom: "Master Direction artistique", ecole: "Brassart", ville: "Paris", rythme: "campus ou alternance", url: "https://www.brassart.fr/en/programs/master-degree-graphic-design-multimedia", places: "non publié par l'école" }
     ] }
 ] };
