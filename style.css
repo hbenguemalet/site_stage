@@ -428,3 +428,5 @@ html[data-theme="dark"] .s-master-titre{ color: var(--a-accent-soft); }
 .s-sections{ display: flex; gap: 6px; margin: 0 0 12px; }
 .s-section{ flex: 1; appearance: none; border: 0; border-radius: 12px; padding: .7em; font: inherit; font-weight: 800; cursor: pointer; color: var(--a-ink); background: var(--s-surface); box-shadow: 0 0 0 1px var(--a-frame-edge); }
 .s-section[aria-pressed="true"]{ color: #fff; background: var(--a-accent-deep); }
+.s-master-alt{ font-size: 13px; font-weight: 700; color: var(--a-accent-deep); }
+html[data-theme="dark"] .s-master-alt{ color: var(--a-accent-soft); }
