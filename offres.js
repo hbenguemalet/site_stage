@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "meilleures": [
   {
    "titre": "Stagiaire designer ux-ui - télétravail",
@@ -37,7 +37,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-02T10:53:59+00:00",
+   "vu": "2026-12-03T13:26:34+00:00",
    "premiere": "2026-11-30T22:36:29+00:00"
   },
   {
@@ -75,7 +75,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-02T10:53:59+00:00",
+   "vu": "2026-12-03T13:26:34+00:00",
    "premiere": "2026-11-26T23:54:46+00:00"
   },
   {
@@ -136,6 +136,25 @@ window.STAGES = {
    "premiere": "2026-11-21T17:32:49+00:00"
   },
   {
+   "titre": "Stage - Graphiste (6 mois)",
+   "entreprise": "Paris Habitat",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=aec44bff56111f3b",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 75,
+   "vu": "2026-12-03T13:26:34+00:00",
+   "premiere": "2026-12-03T13:26:34+00:00"
+  },
+  {
    "titre": "Stagiaire Graphiste / DA Junior (H/F)",
    "entreprise": "BOLD HOUSE",
    "lieu": "Paris (75)",
@@ -151,7 +170,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-02T10:53:59+00:00",
+   "vu": "2026-12-03T13:26:34+00:00",
    "premiere": "2026-12-02T10:53:59+00:00"
   },
   {
@@ -231,6 +250,25 @@ window.STAGES = {
    "premiere": "2026-11-20T20:19:57+00:00"
   },
   {
+   "titre": "Stagiaire - Monteur·euse vidéo esport (H/F)",
+   "entreprise": "BOLD HOUSE",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=049ad8da3b0acffe",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-03T13:26:34+00:00",
+   "premiere": "2026-12-03T13:26:34+00:00"
+  },
+  {
    "titre": "Stage Janvier 2027 – Monteur Vidéo/Cadreur F/H",
    "entreprise": "Atelier b Production",
    "lieu": "Boulogne-Billancourt (92)",
@@ -265,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-02T10:53:59+00:00",
+   "vu": "2026-12-03T13:26:34+00:00",
    "premiere": "2026-11-26T23:54:46+00:00"
   },
   {
@@ -284,7 +322,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-02T10:53:59+00:00",
+   "vu": "2026-12-03T13:26:34+00:00",
    "premiere": "2026-11-24T17:45:07+00:00"
   },
   {
@@ -341,7 +379,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-02T10:53:59+00:00",
+   "vu": "2026-12-03T13:26:34+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -360,7 +398,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-02T10:53:59+00:00",
+   "vu": "2026-12-03T13:26:34+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
