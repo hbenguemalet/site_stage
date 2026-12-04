@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "meilleures": [
   {
    "titre": "Stagiaire designer ux-ui - télétravail",
@@ -37,7 +37,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-03T13:26:34+00:00",
+   "vu": "2026-12-04T08:37:56+00:00",
    "premiere": "2026-11-30T22:36:29+00:00"
   },
   {
@@ -75,7 +75,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-03T13:26:34+00:00",
+   "vu": "2026-12-04T08:37:56+00:00",
    "premiere": "2026-11-26T23:54:46+00:00"
   },
   {
@@ -136,6 +136,25 @@ window.STAGES = {
    "premiere": "2026-11-21T17:32:49+00:00"
   },
   {
+   "titre": "Stage Web Designer – Sites & Interfaces (H/F)",
+   "entreprise": "p4w",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=250e60459f945d02",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 75,
+   "vu": "2026-12-04T08:37:56+00:00",
+   "premiere": "2026-12-04T08:37:56+00:00"
+  },
+  {
    "titre": "Stage - Graphiste (6 mois)",
    "entreprise": "Paris Habitat",
    "lieu": "Paris (75)",
@@ -151,7 +170,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-03T13:26:34+00:00",
+   "vu": "2026-12-04T08:37:56+00:00",
    "premiere": "2026-12-03T13:26:34+00:00"
   },
   {
@@ -170,7 +189,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-03T13:26:34+00:00",
+   "vu": "2026-12-04T08:37:56+00:00",
    "premiere": "2026-12-02T10:53:59+00:00"
   },
   {
@@ -231,6 +250,25 @@ window.STAGES = {
    "premiere": "2026-11-20T20:19:57+00:00"
   },
   {
+   "titre": "Stage Montage vidéo & Création de contenus (H/F)",
+   "entreprise": "Catchapa",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=584c3cc845aa807d",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 65,
+   "vu": "2026-12-04T08:37:56+00:00",
+   "premiere": "2026-12-04T08:37:56+00:00"
+  },
+  {
    "titre": "Stage création vidéo et contenu digital",
    "entreprise": "Douces Maternelles",
    "lieu": "Paris (75)",
@@ -250,6 +288,25 @@ window.STAGES = {
    "premiere": "2026-11-20T20:19:57+00:00"
   },
   {
+   "titre": "Product Marketing & UX/UI Intern (x/f/m) - Milan",
+   "entreprise": "Doctolib",
+   "lieu": "Milan",
+   "url": "https://jobs.ashbyhq.com/doctolib/476f15c8-a4a8-4696-9205-70701e3fa22f",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-04T08:37:56+00:00",
+   "premiere": "2026-12-04T08:37:56+00:00"
+  },
+  {
    "titre": "Stagiaire - Monteur·euse vidéo esport (H/F)",
    "entreprise": "BOLD HOUSE",
    "lieu": "Paris (75)",
@@ -265,7 +322,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-03T13:26:34+00:00",
+   "vu": "2026-12-04T08:37:56+00:00",
    "premiere": "2026-12-03T13:26:34+00:00"
   },
   {
@@ -322,7 +379,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-03T13:26:34+00:00",
+   "vu": "2026-12-04T08:37:56+00:00",
    "premiere": "2026-11-24T17:45:07+00:00"
   },
   {
@@ -379,7 +436,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-03T13:26:34+00:00",
+   "vu": "2026-12-04T08:37:56+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -398,7 +455,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-03T13:26:34+00:00",
+   "vu": "2026-12-04T08:37:56+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -421,6 +478,63 @@ window.STAGES = {
    "score": 40,
    "vu": "2026-11-20T03:16:14+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
+  },
+  {
+   "titre": "Stagiaire Community Manager",
+   "entreprise": "Angie",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=2c67bbbd0ccc2e92",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-04T08:37:56+00:00",
+   "premiere": "2026-12-04T08:37:56+00:00"
+  },
+  {
+   "titre": "Chargé(e) de communication 360° Stage 6 mois",
+   "entreprise": "Association Delta 7",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=8df1615089a54f57",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-04T08:37:56+00:00",
+   "premiere": "2026-12-04T08:37:56+00:00"
+  },
+  {
+   "titre": "Assistant Leader Offre en stage F/H",
+   "entreprise": "AUCHAN RETAIL SERVICES",
+   "lieu": "Villeneuve-d'Ascq (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=80b59ea666ee32df",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-04T08:37:56+00:00",
+   "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
    "titre": "Stage — Assistant(e) E-commerce & Webmarketing (H/F)",
