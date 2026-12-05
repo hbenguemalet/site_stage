@@ -1,7 +1,26 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "meilleures": [
+  {
+   "titre": "Graphiste Designer H/F - Stage début 2027",
+   "entreprise": "Marquetis & CO",
+   "lieu": "Levallois-Perret (92)",
+   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0AOj3TCpktxYnlO9q-4H5ObZXU9NxiEaKV296Gyp8tsYcCHEFxLbhzpXmTM21NG8sqctfNCPmEYc1BebLP3yMCP4WbHZZD2-N2opiST7SavPRMZBczTAEVQ1_-RXJPD1NCI44bjzWIg5Rp99omsJ2pZUSsABjhMz0VqMuI5APdnRq3Y7ccaF6lRqtRFhZfmZLd7POXaDfNN3c8LtGQYPZWlCqhz8KX52xrhIP-3ZLHqgAHQaSo1d4nY5qvFZEZwRmQWg__h2s6GQfOIDGtAVEtwenpMNAf6o21uTMXBVzU3eJFaN9woEM5zOD1t-PJ2ttXwy23DuR2A-QobGY20DtxyBLnfsulw-FRCPAkL_z1KB42WEQmyw9NzuiKRE1vXtXtQc2ldwNpDAT3ywRbdYvRb_hNY6RqxAEh6v6MnmWklULasIRF1tvQ9CmDVrM1q7OuHqfTLRovsQXx1CjxzVp16eystOSqvA0Ai8cOiPwi8bzJYrEOOoMFesZf3Y1ysES08dM1ZZrXNrLD67bu1uyGKYETywCkUv0uXXjyW5kxFd-mIe6B7w0ViJ_PyIAqiQBiuBiehs7HENf71anekf-T1d0v14iSSA3yi7pO89hRpGoLftLQRTOh-xZ9xrHK85J3GP1dp37clST2B1KszlDxJ7M5k1l7pv2HZQotlPGRz5CL6s4VUZDbX7pVHNfbx0BMPGRGxvC-ojjQsuw2A0apEg1dF2CdSCNJhj8Z-vjQsZOkIyJ0x6rQ7R-lgglu5SkAK8bsqddbi5jllxt2mXxuTtXQyxL_HGQK1LjnyNW54DtOvKIQbn8QXIz0u5PPNoh7sU0abKlk-4yaZfA1CjiCpw9EaVwU416i6aVxMEMt3kmKsLyS9_pZS2OmifzudrvM%3D&rm=2&xkcb=SoC16_M2bhPp6aQA7J0CbzkdCdPP&jsa=8926&camk=aMELOn-zddME-MtG5x2OAw%3D%3D&tmtk=1k913pg82ieol800&gdfvj=1&plid=indeed-jobalert&alid=6afefc2704a2d14154c9adf8&fvj=1&g1tAS=true",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : 2027",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 80,
+   "vu": "2026-12-05T00:58:38+00:00",
+   "premiere": "2026-12-05T00:58:38+00:00"
+  },
   {
    "titre": "Stagiaire designer ux-ui - télétravail",
    "entreprise": "Safe",
@@ -37,7 +56,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-04T17:58:36+00:00",
+   "vu": "2026-12-05T00:58:38+00:00",
    "premiere": "2026-11-30T22:36:29+00:00"
   },
   {
@@ -75,7 +94,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-04T17:58:36+00:00",
+   "vu": "2026-12-05T00:58:38+00:00",
    "premiere": "2026-11-26T23:54:46+00:00"
   },
   {
@@ -136,6 +155,25 @@ window.STAGES = {
    "premiere": "2026-11-21T17:32:49+00:00"
   },
   {
+   "titre": "Stage - Assistant(e) Graphiste Print & Digital F/H",
+   "entreprise": "Groupe Galeries Lafayette",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=35aa03c281eab511",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 75,
+   "vu": "2026-12-05T00:58:38+00:00",
+   "premiere": "2026-12-05T00:58:38+00:00"
+  },
+  {
    "titre": "Stage Web Designer – Sites & Interfaces (H/F)",
    "entreprise": "p4w",
    "lieu": "Paris (75)",
@@ -151,7 +189,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-04T17:58:36+00:00",
+   "vu": "2026-12-05T00:58:38+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -170,7 +208,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-04T17:58:36+00:00",
+   "vu": "2026-12-05T00:58:38+00:00",
    "premiere": "2026-12-03T13:26:34+00:00"
   },
   {
@@ -265,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-04T17:58:36+00:00",
+   "vu": "2026-12-05T00:58:38+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -303,7 +341,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-04T17:58:36+00:00",
+   "vu": "2026-12-05T00:58:38+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -322,7 +360,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-04T17:58:36+00:00",
+   "vu": "2026-12-05T00:58:38+00:00",
    "premiere": "2026-12-03T13:26:34+00:00"
   },
   {
@@ -436,7 +474,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-04T17:58:36+00:00",
+   "vu": "2026-12-05T00:58:38+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -455,7 +493,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-04T17:58:36+00:00",
+   "vu": "2026-12-05T00:58:38+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -480,6 +518,63 @@ window.STAGES = {
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
+   "titre": "Stage de fin d'études - Assistant responsable d'affaires H/F",
+   "entreprise": "Spie batignolles",
+   "lieu": "Marquette-lez-Lille (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=d84ce0fd794f2f16",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-05T00:58:38+00:00",
+   "premiere": "2026-12-05T00:58:38+00:00"
+  },
+  {
+   "titre": "Stage - Assistant(e) RSI Métiers H/F",
+   "entreprise": "KAEFER WANNER",
+   "lieu": "Templemars (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=5d240336d628461f",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-05T00:58:38+00:00",
+   "premiere": "2026-12-05T00:58:38+00:00"
+  },
+  {
+   "titre": "STAGE Assistant Marketing Digital H/F",
+   "entreprise": "COM' DES ENFANTS",
+   "lieu": "Marcq-en-Barœul (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=42388eb57593d00e",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-05T00:58:38+00:00",
+   "premiere": "2026-12-05T00:58:38+00:00"
+  },
+  {
    "titre": "Stagiaire Community Manager",
    "entreprise": "Angie",
    "lieu": "Paris (75)",
@@ -495,7 +590,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-04T17:58:36+00:00",
+   "vu": "2026-12-05T00:58:38+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -514,7 +609,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-04T17:58:36+00:00",
+   "vu": "2026-12-05T00:58:38+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -533,7 +628,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-04T17:58:36+00:00",
+   "vu": "2026-12-05T00:58:38+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
