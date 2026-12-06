@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "meilleures": [
   {
    "titre": "Graphiste Designer H/F - Stage début 2027",
@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -56,7 +56,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-11-30T22:36:29+00:00"
   },
   {
@@ -170,7 +170,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -189,7 +189,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -303,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -341,7 +341,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -474,7 +474,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -493,7 +493,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -518,6 +518,25 @@ window.STAGES = {
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
+   "titre": "Assistant événementiel H/F - STAGE",
+   "entreprise": "LOCADECO",
+   "lieu": "Lille (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=fda1c2c0b302d5a7",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-06T00:04:54+00:00",
+   "premiere": "2026-12-06T00:04:54+00:00"
+  },
+  {
    "titre": "Stage de fin d'études - Assistant responsable d'affaires H/F",
    "entreprise": "Spie batignolles",
    "lieu": "Marquette-lez-Lille (59)",
@@ -533,7 +552,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -552,7 +571,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -571,7 +590,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -590,7 +609,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -609,7 +628,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -628,7 +647,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-05T17:59:21+00:00",
+   "vu": "2026-12-06T00:04:54+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
