@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -56,7 +56,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-11-30T22:36:29+00:00"
   },
   {
@@ -155,6 +155,25 @@ window.STAGES = {
    "premiere": "2026-11-21T17:32:49+00:00"
   },
   {
+   "titre": "STAGE ASSISTANT(E) GRAPHISTE - 3 à 6 MOIS (H/F)",
+   "entreprise": "Lesaffre",
+   "lieu": "Marcq-en-Barœul (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=80bfdde1425feff2",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 75,
+   "vu": "2026-12-07T21:54:04+00:00",
+   "premiere": "2026-12-07T21:54:04+00:00"
+  },
+  {
    "titre": "Stage - Assistant(e) Graphiste Print & Digital F/H",
    "entreprise": "Groupe Galeries Lafayette",
    "lieu": "Paris (75)",
@@ -170,7 +189,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -189,7 +208,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -303,7 +322,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -341,7 +360,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -474,7 +493,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -493,7 +512,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -533,7 +552,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-12-06T00:04:54+00:00"
   },
   {
@@ -552,7 +571,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -571,7 +590,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -628,7 +647,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -647,7 +666,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-07T08:11:35+00:00",
+   "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
