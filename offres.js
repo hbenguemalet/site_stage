@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-12-08T07:43:25+00:00"
   },
   {
@@ -75,7 +75,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-11-30T22:36:29+00:00"
   },
   {
@@ -189,7 +189,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-12-07T21:54:04+00:00"
   },
   {
@@ -208,7 +208,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -227,7 +227,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -341,7 +341,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -364,6 +364,44 @@ window.STAGES = {
    "premiere": "2026-11-20T20:19:57+00:00"
   },
   {
+   "titre": "Stage – Vidéaste / Monteur vidéo (H/F)",
+   "entreprise": "Groupe Amaury",
+   "lieu": "Boulogne-Billancourt (92)",
+   "url": "https://fr.indeed.com/viewjob?jk=48edbf14964f9505",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-08T20:27:43+00:00",
+   "premiere": "2026-12-08T20:27:43+00:00"
+  },
+  {
+   "titre": "Assistant Editorial Marketing & Partnership - Stage",
+   "entreprise": "Believe",
+   "lieu": "Paris",
+   "url": "https://jobs.smartrecruiters.com/believe/744000165955129",
+   "etoile": false,
+   "salaire": "",
+   "site": "Smartrecruiters",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-08T20:27:43+00:00",
+   "premiere": "2026-12-08T20:27:43+00:00"
+  },
+  {
    "titre": "Product Marketing & UX/UI Intern (x/f/m) - Milan",
    "entreprise": "Doctolib",
    "lieu": "Milan",
@@ -379,7 +417,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -512,7 +550,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -531,11 +569,30 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
  "autres": [
+  {
+   "titre": "CTO Founder Associate - internship",
+   "entreprise": "Alan",
+   "lieu": "Paris, France",
+   "url": "https://jobs.ashbyhq.com/alan/d457e0f1-2418-4759-b4ed-e41fdff50bf0",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 40,
+   "vu": "2026-12-08T20:27:43+00:00",
+   "premiere": "2026-12-08T20:27:43+00:00"
+  },
   {
    "titre": "B2C CRM Marketing Intern - Milano (x/f/m)",
    "entreprise": "Doctolib",
@@ -556,6 +613,63 @@ window.STAGES = {
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
+   "titre": "Assistant Marketplace stage 6mois F/H",
+   "entreprise": "AUCHAN RETAIL SERVICES",
+   "lieu": "Villeneuve-d'Ascq (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=d6fef69a66ce03b7",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-08T20:27:43+00:00",
+   "premiere": "2026-12-08T20:27:43+00:00"
+  },
+  {
+   "titre": "Stage — Assistant·e Marketing & Communication",
+   "entreprise": "HUGY",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=ca70f8affff6f4fd",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-08T20:27:43+00:00",
+   "premiere": "2026-12-08T20:27:43+00:00"
+  },
+  {
+   "titre": "Stage Assistant.e Communication (+Production)",
+   "entreprise": "AU REVOIR CHARLIE - Audio Agency",
+   "lieu": "Levallois-Perret (92)",
+   "url": "https://fr.indeed.com/viewjob?jk=4dcf6b0792b6d1dc",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-08T20:27:43+00:00",
+   "premiere": "2026-12-08T20:27:43+00:00"
+  },
+  {
    "titre": "Assistant événementiel H/F - STAGE",
    "entreprise": "LOCADECO",
    "lieu": "Lille (59)",
@@ -571,7 +685,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-12-06T00:04:54+00:00"
   },
   {
@@ -590,7 +704,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -609,7 +723,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -666,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-08T07:43:25+00:00",
+   "vu": "2026-12-08T20:27:43+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
