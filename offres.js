@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-09T05:46:22+00:00"
   },
   {
@@ -94,7 +94,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-11-30T22:36:29+00:00"
   },
   {
@@ -193,6 +193,25 @@ window.STAGES = {
    "premiere": "2026-11-21T17:32:49+00:00"
   },
   {
+   "titre": "Assistant(e) graphiste - Stage",
+   "entreprise": "Balzac Paris",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=226fb4a35480eb7c",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 75,
+   "vu": "2026-12-09T20:58:56+00:00",
+   "premiere": "2026-12-09T20:58:56+00:00"
+  },
+  {
    "titre": "STAGE ASSISTANT(E) GRAPHISTE - 3 à 6 MOIS (H/F)",
    "entreprise": "Lesaffre",
    "lieu": "Marcq-en-Barœul (59)",
@@ -208,7 +227,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-07T21:54:04+00:00"
   },
   {
@@ -246,7 +265,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -360,7 +379,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -398,7 +417,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -417,7 +436,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -436,7 +455,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -569,7 +588,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -588,11 +607,30 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
  "autres": [
+  {
+   "titre": "CTO Founder Associate - internship",
+   "entreprise": "Alan",
+   "lieu": "Paris, France",
+   "url": "https://jobs.ashbyhq.com/alan/7a2ae8a0-484e-4b74-9b74-09c294ba3e16",
+   "etoile": false,
+   "salaire": "",
+   "site": "Ashby",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 40,
+   "vu": "2026-12-09T20:58:56+00:00",
+   "premiere": "2026-12-09T20:58:56+00:00"
+  },
   {
    "titre": "CTO Founder Associate - internship",
    "entreprise": "Alan",
@@ -632,6 +670,25 @@ window.STAGES = {
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
+   "titre": "Stage Assistant(e) Chef(fe) de projets Éolien",
+   "entreprise": "ESCOFI",
+   "lieu": "Villeneuve-d'Ascq (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=1cfb7cd689538e7a",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-09T20:58:56+00:00",
+   "premiere": "2026-12-09T20:58:56+00:00"
+  },
+  {
    "titre": "Assistant Marketplace stage 6mois F/H",
    "entreprise": "AUCHAN RETAIL SERVICES",
    "lieu": "Villeneuve-d'Ascq (59)",
@@ -647,7 +704,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -666,7 +723,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -685,7 +742,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -704,7 +761,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-06T00:04:54+00:00"
   },
   {
@@ -723,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -742,7 +799,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -799,7 +856,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T05:46:22+00:00",
+   "vu": "2026-12-09T20:58:56+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
