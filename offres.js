@@ -1,7 +1,26 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "meilleures": [
+  {
+   "titre": "Graphiste Designer H/F - Stage début 2027",
+   "entreprise": "Marquetis & CO",
+   "lieu": "Levallois-Perret (92)",
+   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0AOj3TCpktxYnlO9q-4H5ObZXU9NxiEaKV296Gyp8tsYcCHEFxLbhzpXmTM21NG8sqctfNCPmEYc1BebLP3yMCP4WbHZZD2-N2opiST7SavPRMZBczTAEVQ1_-RXJPD1NCI44bjzWIg5Rp99omsJ2pZUSsABjhMz0VqMuI5APdnRq3Y7ccaF6lRqtRFhZfmZLd7POXaDfNN3c8LtGQYPZWlCqhz8KX52xo4HnVaZYxZorJkqs9o8260g9izpKqwseqUgSIYwbRmSo8eok0JB0m9cXkfMfE8I6fAjSw-QlOLa_QOGht3cP3W-ve-gpytlHKbBOsYEsAufjdLgd1pzlsQodDuFFE7bH7HmU_ZrPZLAugZaMQJZDG1EOW-sfYMFykq3Yf2j50edgLEJGCZG2EpS-A481SGSZItmNWFcU97Kf0lM3vaHK8VDAKvJpcX01he7nxmZp69pVlGFE55byz3m_HoZ5kRe_tZAF2fLDmlP49eNgUfz1XHhoEHVrcU8Q1I6awNP-tv7I_Ve7wvjEqOlVgxAg_05eQr-CT2rzZI58-s-Ei-DehMakcev-0mBen6ThmD7pgclCKmTdfwK2sPD7vUeLzjBSF5otzYQy8yfRLuLvviBb2HCAtmV-lFnzkc-euz9AJwWIGy2u4lWhMByqC1d94E1KihZaVFcpTK9qmpjYvZIJEHuR5lj0oTro17f4TQUBuRzsZdckUC_lPawf_BHwCaYHlrwcwlGQf_T66VyZGGKcG2li3pb7xLi4HN-F55hqqwFy2LGc5zPB7rgG-XhJBTofNb1edrMGcm9mynfofuekstejmNq9FnDwmZspLkoQ6hgVW1cnE-FesR1gsBQ7W3OLkWk9uvK6EZFMqwXHWikbUWeU5Dykmjl9k%3D&rm=2&xkcb=SoAT6_M2bou4dJVDA50MbzkdCdPP&jsa=6136&camk=aMELOn-zddME-MtG5x2OAw%3D%3D&tmtk=1k98jdt2sieol800&gdfvj=1&plid=indeed-jobalert&alid=6afefc2704a2d14154c9adf8&fvj=1&g1tAS=true",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : 2027",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 80,
+   "vu": "2026-12-10T09:38:06+00:00",
+   "premiere": "2026-12-10T09:38:06+00:00"
+  },
   {
    "titre": "Graphiste Designer H/F - Stage début 2027",
    "entreprise": "Marquetis & CO",
@@ -94,7 +113,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-11-30T22:36:29+00:00"
   },
   {
@@ -208,7 +227,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -227,7 +246,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-07T21:54:04+00:00"
   },
   {
@@ -265,7 +284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -379,7 +398,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -417,7 +436,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -436,7 +455,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -455,7 +474,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -588,7 +607,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -607,7 +626,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -628,7 +647,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -685,7 +704,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -704,7 +723,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -723,7 +742,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -742,7 +761,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -761,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-06T00:04:54+00:00"
   },
   {
@@ -780,7 +799,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
@@ -799,7 +818,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-09T20:58:56+00:00",
+   "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
   },
   {
