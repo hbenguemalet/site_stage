@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-11T00:34:01+00:00"
   },
   {
@@ -231,6 +231,44 @@ window.STAGES = {
    "premiere": "2026-11-21T17:32:49+00:00"
   },
   {
+   "titre": "Assistant.e graphiste F/H/ NB - stage",
+   "entreprise": "Sony Music Entertainment France",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=18554be022cb32c3",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 75,
+   "vu": "2026-12-11T20:53:37+00:00",
+   "premiere": "2026-12-11T20:53:37+00:00"
+  },
+  {
+   "titre": "Assistant.e graphiste F/H / NB - stage",
+   "entreprise": "Sony Music Global Job Board",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=6550ede42172129f",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 75,
+   "vu": "2026-12-11T20:53:37+00:00",
+   "premiere": "2026-12-11T20:53:37+00:00"
+  },
+  {
    "titre": "Stagiaire – graphisme, communication",
    "entreprise": "France Nature Environnement",
    "lieu": "Paris (75)",
@@ -246,7 +284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-11T00:34:01+00:00"
   },
   {
@@ -265,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -284,7 +322,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-07T21:54:04+00:00"
   },
   {
@@ -322,7 +360,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -436,7 +474,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -474,7 +512,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-11T00:34:01+00:00"
   },
   {
@@ -493,7 +531,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -512,7 +550,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -531,7 +569,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -664,7 +702,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -683,7 +721,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -704,7 +742,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -742,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -761,7 +799,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -780,7 +818,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -799,7 +837,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-11T03:28:31+00:00",
+   "vu": "2026-12-11T20:53:37+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
