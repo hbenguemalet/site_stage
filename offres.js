@@ -1,7 +1,26 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "meilleures": [
+  {
+   "titre": "Graphiste Designer H/F - Stage début 2027",
+   "entreprise": "Marquetis & CO",
+   "lieu": "Levallois-Perret (92)",
+   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0AOj3TCpktxYnlO9q-4H5ObZXU9NxiEaKV296Gyp8tsYcCHEFxLbhzpXmTM21NG8sqctfNCPmEYc1BebLP3yMCP4WbHZZD2-N2opiST7SavPRMZBczTAEVQ1_-RXJPD1NCI44bjzWIg5Rp99omsJ2pZUSsABjhMz0VqMuI5APdnRq3Y7ccaF6lRqtRFhZfmZLd7POXaDfNN3c8LtGQYPZWlCqhz8KX52xoKOMWgJVczPXXHqgG1UQkuKqG-3TwYnA4yQJ6LmkRIZZXAQXmgmY9tR-lER5iKj9EoejNqsM--mG0nF6CfbIkleVjJJo33XqBKgYT1_JU4bFLj2e42fcJ17RXLkgj0079xr7wGq4yavv1tk-nHjmHg0_2UueU1UJNqsJTNlnAGboaX9UpxU3-NIoHvEjKqnBQBYmZQGTtCKLLhGUAoYBRIgVObxmIJ1Nw4NPm6E8_i9uFVkmO79biBuEePgeDOwRhvrPxlUJZkanhL-miz-2Moq13IrhXKz5H2aRsK2i6LWEFCBBIuyrdkS99vUutxOnS7cfZg_jo650rDuk6zxuDL6DfESIxvMpcHfdMRwI9HWZVMhuItSr9H3Lf4FRMyhT_P-W7vBMJFfpbFy4q0l-idaqRD99L1qGCne99mp4weMNdL8P-WyRfXd6LU7m6sD2AFa8y94XursUtMvkKXrpKfgWEtAJ4mVTPEEV_87KjpFS7_ZQO4h6HApKDvixXtyd1pK7jNe3xSqGgSz4hoxexD4hz7z2bjCcWeqvdJ_a7x2Bdc473oxRNcpIW0KbIzOxiw149OqNrlLzzWA2QZq4P4rerCwxneH4p1t3FfSHqKT84lnZc2v9zyZarRtsz1r2WSmr5q4DEJADpLezUOVY4ckaTgK-LIzQ8%3D&rm=2&xkcb=SoA66_M2bwQrqh2upB0BbzkdCdPP&jsa=3913&camk=aMELOn-zddME-MtG5x2OAw%3D%3D&tmtk=1k9gc9317ieol800&gdfvj=1&plid=indeed-jobalert&alid=6afefc2704a2d14154c9adf8&fvj=1&g1tAS=true",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : 2027",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 80,
+   "vu": "2026-12-11T00:34:39+00:00",
+   "premiere": "2026-12-11T00:34:01+00:00"
+  },
   {
    "titre": "Graphiste Designer H/F - Stage début 2027",
    "entreprise": "Marquetis & CO",
@@ -212,6 +231,25 @@ window.STAGES = {
    "premiere": "2026-11-21T17:32:49+00:00"
   },
   {
+   "titre": "Stagiaire – graphisme, communication",
+   "entreprise": "France Nature Environnement",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=4fb7790d9f0f01d3",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 75,
+   "vu": "2026-12-11T00:34:39+00:00",
+   "premiere": "2026-12-11T00:34:01+00:00"
+  },
+  {
    "titre": "Assistant(e) graphiste - Stage",
    "entreprise": "Balzac Paris",
    "lieu": "Paris (75)",
@@ -227,7 +265,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:39+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -246,7 +284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:39+00:00",
    "premiere": "2026-12-07T21:54:04+00:00"
   },
   {
@@ -284,7 +322,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:39+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -398,7 +436,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:39+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -421,6 +459,25 @@ window.STAGES = {
    "premiere": "2026-11-20T20:19:57+00:00"
   },
   {
+   "titre": "Stage – Cadreur-Monteur Vidéo (F/H) | DEEPLENS AGENCY",
+   "entreprise": "Deeplens Agency",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=e915ac51bb131579",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-11T00:34:39+00:00",
+   "premiere": "2026-12-11T00:34:01+00:00"
+  },
+  {
    "titre": "Stage – Vidéaste / Monteur vidéo (H/F)",
    "entreprise": "Groupe Amaury",
    "lieu": "Boulogne-Billancourt (92)",
@@ -436,7 +493,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:39+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -455,7 +512,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:01+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -474,7 +531,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:01+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -607,7 +664,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:01+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -626,7 +683,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:01+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -647,7 +704,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:01+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -704,7 +761,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:39+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -723,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:39+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -742,7 +799,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:39+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -761,7 +818,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-10T09:38:06+00:00",
+   "vu": "2026-12-11T00:34:39+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
