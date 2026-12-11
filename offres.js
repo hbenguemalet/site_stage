@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-11T00:34:39+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-11T00:34:01+00:00"
   },
   {
@@ -246,7 +246,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T00:34:39+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-11T00:34:01+00:00"
   },
   {
@@ -265,7 +265,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T00:34:39+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -284,7 +284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T00:34:39+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-07T21:54:04+00:00"
   },
   {
@@ -322,7 +322,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-11T00:34:39+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -436,7 +436,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-11T00:34:39+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -474,7 +474,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T00:34:39+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-11T00:34:01+00:00"
   },
   {
@@ -493,7 +493,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T00:34:39+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -512,7 +512,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T00:34:01+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -531,7 +531,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T00:34:01+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -664,7 +664,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T00:34:01+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -683,7 +683,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-11T00:34:01+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -704,7 +704,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-11T00:34:01+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -727,25 +727,6 @@ window.STAGES = {
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
-   "titre": "B2C CRM Marketing Intern - Milano (x/f/m)",
-   "entreprise": "Doctolib",
-   "lieu": "Milan",
-   "url": "https://jobs.ashbyhq.com/doctolib/15fba98a-e412-4676-8c78-01a2a49ade34",
-   "etoile": false,
-   "salaire": "",
-   "site": "Ashby",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 40,
-   "vu": "2026-11-20T03:16:14+00:00",
-   "premiere": "2026-11-18T21:47:49+00:00"
-  },
-  {
    "titre": "Stage Assistant(e) Chef(fe) de projets Éolien",
    "entreprise": "ESCOFI",
    "lieu": "Villeneuve-d'Ascq (59)",
@@ -761,7 +742,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-11T00:34:39+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -780,7 +761,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-11T00:34:39+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -799,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-11T00:34:39+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -818,7 +799,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-11T00:34:39+00:00",
+   "vu": "2026-12-11T03:28:31+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
