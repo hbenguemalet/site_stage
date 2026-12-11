@@ -27,3 +27,11 @@ Crée une boîte dédiée, mets-y des alertes Indeed / HelloWork / LinkedIn, pui
 `IMAP_HOST`, `IMAP_USER`, `IMAP_PASSWORD`, `IMAP_FOLDER`, et passe `sources.email_alerts` à `true` dans `bot/config.yaml`.
 
 Bot d'origine : jobs-bot de Louis Hanquiez, adapté avec son accord.
+
+## Pourquoi ces fonctionnalités
+Même moteur que `site-alternance`, réglé pour la recherche de stages (design, graphisme, mode, espace, édition, culture).
+- **Bot horaire sur GitHub Actions** : les offres des pages carrières sont collectées sans machine allumée.
+- **4 listes, suivi, relance J+10, tableau de bord** : même logique de pipeline de candidature que pour l'alternance.
+- **Annonces gardées protégées** (copie IndexedDB, restauration automatique, stockage persistant, code de transfert Safari ↔ app) : sur iPhone, Safari peut vider les données d'un site ; ces garde-fous évitent de perdre la sélection.
+- **Bouton « Envoyer ma sauvegarde »** : exporter ses choix via la feuille de partage du téléphone.
+- **Onglet Masters** (journalisme culturel, direction artistique ; Lille et Paris) avec fiche, lien officiel, places et filtre alternance : préparer la suite d'études en parallèle des stages.
