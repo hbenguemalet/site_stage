@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "meilleures": [
   {
    "titre": "Graphiste Designer H/F - Stage début 2027",
@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-12T11:06:31+00:00",
+   "vu": "2026-12-13T02:55:32+00:00",
    "premiere": "2026-12-11T00:34:01+00:00"
   },
   {
@@ -231,6 +231,25 @@ window.STAGES = {
    "premiere": "2026-11-21T17:32:49+00:00"
   },
   {
+   "titre": "INTERN PRODUCT DESIGN – Architecture & Retail",
+   "entreprise": "Mango",
+   "lieu": "Palau-solità i Plegamans, Barcelona provincia",
+   "url": "https://fr.indeed.com/viewjob?jk=679152ba9e77c07d",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 75,
+   "vu": "2026-12-13T02:55:32+00:00",
+   "premiere": "2026-12-13T02:55:32+00:00"
+  },
+  {
    "titre": "Assistant.e graphiste F/H/ NB - stage",
    "entreprise": "Sony Music Entertainment France",
    "lieu": "Paris (75)",
@@ -246,7 +265,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-12T11:06:31+00:00",
+   "vu": "2026-12-13T02:55:32+00:00",
    "premiere": "2026-12-11T20:53:37+00:00"
   },
   {
@@ -265,7 +284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-12T11:06:31+00:00",
+   "vu": "2026-12-13T02:55:32+00:00",
    "premiere": "2026-12-11T20:53:37+00:00"
   },
   {
@@ -284,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-12T11:06:31+00:00",
+   "vu": "2026-12-13T02:55:32+00:00",
    "premiere": "2026-12-11T00:34:01+00:00"
   },
   {
@@ -303,7 +322,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-12T11:06:31+00:00",
+   "vu": "2026-12-13T02:55:32+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -497,6 +516,25 @@ window.STAGES = {
    "premiere": "2026-11-20T20:19:57+00:00"
   },
   {
+   "titre": "Vidéaste & Monteur Vidéo – Stage H/F",
+   "entreprise": "MZ FACTORY",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0Ab56aBKnHxOXfePkopfRkBfb6zif9F_U1lLpIKJC1HI4q2KYJI-k5xPYLx7DV-JOhOaXeOdJXxbSt3p7wcv9WaudYfd_4zi2BGmQEXRsk-pugI63BeELG7Wq7tQpWk5QnwmDBTATwEy3iQC65A0fMdgi4TaLcpjWwHz6aO31eFf5MDfHUXlBfRgvfBdfC9DDK4iBXMmzfhbAk5ZdWRCjk3UlvXzsxZTTLNKS1_cA7WMx4JSEGg4VBSwAA9bE7mkDvHrbsBawbtaHrC3gY-8rMzX-TWymMTqnVVUFZ2ZbWq1aU5JbrVN1w1gpC3Sp6pQ6cyNULEmcxQFcSbXjR2VBM09VjO9lI6GnKj8lVjA6eqthPl8dHtCIwajxf8gC9grBljsmfYki8uRTd2Tc0vrC9k8TljavkC0W0_RjtDiYyq5QlKZYQcqsKAuzeb-v5MBZofQbO37JQYzkKzcemmP7lqcEKHP1iPZLpxb4axWcS14JFq4AObMmSsIav1dxVfMwDYpP4I0dGw7fah-NsgAq2fPUsVJMZHofTFtbx4ksLTBtK28SIYJta3MvQrf2xvoeb58sttAMQjEUmEDg0Ker30-3p4KChb_0_Odthrvhkri76MJFk1QEo9Z0F0NSvvZv7ZNs0PJEFfkzlDTZbWJwURDrqA4xQ2m-Q5GQyn7ipsA4TDhd8XmM7hbdSeYCACaF-6k0n_wlyCYpVuk_zkCRWNzXQjCPNzyMefVIz9vhslUq4d0ym4KUj6KW-IdaZNwwsQTGHo1oefW4aC_ga_2ih7t3oOCC57LQhJ9MhsIF1zhXsixo8oh8lKNDhMCiwI5J5U8oyjGs04NkxHlXY0wj9cU0IvZBNV-Qy3TdH3op4jIaU6VrBr_HiCRQ1IVb0zSmc%3D&rm=2&xkcb=SoB66_M2b1n441xmBZ0WbzkdCdPP&jsa=8513&camk=aMELOn-zddPAARBm9xZj2Q%3D%3D&tmtk=1k9lntoglieol803&gdfvj=1&plid=indeed-jobalert&alid=6afefc2704a2d14154c9adf8&fvj=1&g1tAS=true",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-13T02:55:32+00:00",
+   "premiere": "2026-12-13T02:55:32+00:00"
+  },
+  {
    "titre": "Stage – Cadreur-Monteur Vidéo (F/H) | DEEPLENS AGENCY",
    "entreprise": "Deeplens Agency",
    "lieu": "Paris (75)",
@@ -512,7 +550,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-12T11:06:31+00:00",
+   "vu": "2026-12-13T02:55:32+00:00",
    "premiere": "2026-12-11T00:34:01+00:00"
   },
   {
@@ -550,7 +588,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-12T11:06:31+00:00",
+   "vu": "2026-12-13T02:55:32+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -569,7 +607,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-12T11:06:31+00:00",
+   "vu": "2026-12-13T02:55:32+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -702,7 +740,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-12T11:06:31+00:00",
+   "vu": "2026-12-13T02:55:32+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   },
   {
@@ -721,7 +759,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-12T11:06:31+00:00",
+   "vu": "2026-12-13T02:55:32+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -742,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-12T11:06:31+00:00",
+   "vu": "2026-12-13T02:55:32+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
