@@ -430,3 +430,12 @@ html[data-theme="dark"] .s-master-titre{ color: var(--a-accent-soft); }
 .s-section[aria-pressed="true"]{ color: #fff; background: var(--a-accent-deep); }
 .s-master-alt{ font-size: 13px; font-weight: 700; color: var(--a-accent-deep); }
 html[data-theme="dark"] .s-master-alt{ color: var(--a-accent-soft); }
+
+/* Finitions mobile : zones tactiles >= 44 px sans changer la mise en page visible (zone de clic étendue par ::after). */
+@media (pointer: coarse){
+  .tt-onglet, .s-onglet, .s-filtre, .s-rond, .s-rond--mini, summary{ position: relative; }
+  .tt-onglet::after, .s-onglet::after, .s-filtre::after, .s-rond::after, .s-rond--mini::after, summary::after{
+    content: ""; position: absolute; left: 0; right: 0; top: 50%; height: max(100%, 44px); transform: translateY(-50%); }
+  .s-rond::after, .s-rond--mini::after{ left: 50%; right: auto; width: max(100%, 44px); transform: translate(-50%, -50%); }
+  .s-tete .a-chip{ font-size: 12px; }
+}
