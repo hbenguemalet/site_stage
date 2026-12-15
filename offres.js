@@ -1,7 +1,26 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "meilleures": [
+  {
+   "titre": "Graphiste Designer H/F - Stage début 2027",
+   "entreprise": "Marquetis & CO",
+   "lieu": "Levallois-Perret (92)",
+   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0AOj3TCpktxYnlO9q-4H5ObZXU9NxiEaKV296Gyp8tsYcCHEFxLbhzpXmTM21NG8sqctfNCPmEYc1BebLP3yMCP4WbHZZD2-N2opiST7SavPRMZBczTAEVQ1_-RXJPD1NCI44bjzWIg5Rp99omsJ2pZUSsABjhMz0VqMuI5APdnRq3Y7ccaF6lRqtRFhZfmZLd7POXaDfNN3c8LtGQYPZWlCqhz8KX52xooGLLAdLcileqcUkq-dv1hYPId9hN9JeXRDH-rk1WURgwR3jKGcxRMbXo2uW45HsgaSD7BT7pkgwS1gliCgpElP6XpMKBqlerVKeRj9EznGWPWixIIEXkVidTYbjrvhNEDvO-P4cvk1RULOwTz1wi-W3KW5G5hJYnexFFA0P-OwOtmSDgMs2p6AM1CZpvLiiSeXdO-FEY0iFyl9uDYg4678K9RSWq2FEyEk47NpCSJAZrDqOct3hZjwESOkq3sIymLeJe5DW5pUSI9PB9JVh3nDuaZ8qfEpQX15oWHBzQyNjbzx540d4Mp8_9IEBfTM2xjdkwckJbrbg6xD4qFC_HRQiCwi8WqGkZ7GWG_z29weyhrSdc2sO0OzB91DzuYnjhBg7FEk8QGjTmOns3Y0ha1J4v2hiXwnlAMgHZOlCHt0MP6Vkw4z7buA3EV_Uq4w_K1225DU3JPFN7-4hPEzWY68Ty7GDA0QvotDIXtbuHQEM0nyuPkUZvX0FwZL9iUCHvvpYq6vpMN1mRX-_Fk7P07n9WA5dhOleQwB6T5a7ChAPeVTjTabUIN9_HKzwiSomXPeIPRM8uLsfK42Y_a_0SkW4NKjF19E9xFpQMXLGNNpqVLif4nSNum_MS4Wyt58DsrENsyJ2iJ-6iH9wXsBqBeAp70VPEM0uc%3D&rm=2&xkcb=SoBs6_M2b1n47KRmBZ0cbzkdCdPP&jsa=8510&camk=aMELOn-zddME-MtG5x2OAw%3D%3D&tmtk=1k9lntoglieol803&gdfvj=1&plid=indeed-jobalert&alid=6afefc2704a2d14154c9adf8&fvj=1&g1tAS=true",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : 2027",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 80,
+   "vu": "2026-12-15T05:08:03+00:00",
+   "premiere": "2026-12-15T05:08:03+00:00"
+  },
   {
    "titre": "Graphiste Designer H/F - Stage début 2027",
    "entreprise": "Marquetis & CO",
@@ -250,6 +269,25 @@ window.STAGES = {
    "premiere": "2026-11-21T17:32:49+00:00"
   },
   {
+   "titre": "Stagiaire graphiste print & digital (H/F)",
+   "entreprise": "Maisons & Manufactures",
+   "lieu": "Paris 2e (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=11df217db868c9a7",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 75,
+   "vu": "2026-12-15T05:08:03+00:00",
+   "premiere": "2026-12-15T05:08:03+00:00"
+  },
+  {
    "titre": "INTERN PRODUCT DESIGN – Architecture & Retail",
    "entreprise": "Mango",
    "lieu": "Palau-solità i Plegamans, Barcelona provincia",
@@ -265,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-14T07:54:28+00:00",
+   "vu": "2026-12-15T05:08:03+00:00",
    "premiere": "2026-12-13T02:55:32+00:00"
   },
   {
@@ -303,7 +341,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-14T07:54:28+00:00",
+   "vu": "2026-12-15T05:08:03+00:00",
    "premiere": "2026-12-11T20:53:37+00:00"
   },
   {
@@ -550,7 +588,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T07:54:28+00:00",
+   "vu": "2026-12-15T05:08:03+00:00",
    "premiere": "2026-12-13T02:55:32+00:00"
   },
   {
@@ -588,7 +626,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-12T11:06:31+00:00",
+   "vu": "2026-12-15T05:08:03+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -607,7 +645,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T07:54:28+00:00",
+   "vu": "2026-12-15T05:08:03+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -626,7 +664,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T07:54:28+00:00",
+   "vu": "2026-12-15T05:08:03+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -778,7 +816,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-14T07:54:28+00:00",
+   "vu": "2026-12-15T05:08:03+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -799,7 +837,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-14T07:54:28+00:00",
+   "vu": "2026-12-15T05:08:03+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
