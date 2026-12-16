@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-16T12:25:09+00:00",
+   "vu": "2026-12-16T21:44:13+00:00",
    "premiere": "2026-12-16T01:12:02+00:00"
   },
   {
@@ -303,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-16T12:25:09+00:00",
+   "vu": "2026-12-16T21:44:13+00:00",
    "premiere": "2026-12-15T05:08:03+00:00"
   },
   {
@@ -360,7 +360,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-16T12:25:09+00:00",
+   "vu": "2026-12-16T21:44:13+00:00",
    "premiere": "2026-12-11T20:53:37+00:00"
   },
   {
@@ -592,6 +592,25 @@ window.STAGES = {
    "premiere": "2026-11-20T20:19:57+00:00"
   },
   {
+   "titre": "Stage - Assistant.e Directeur.rice Artistique",
+   "entreprise": "DC Company",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=2203daec5b15fab3",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-16T21:44:13+00:00",
+   "premiere": "2026-12-16T21:44:13+00:00"
+  },
+  {
    "titre": "Stage – Content Creator & Video Editor (F/H) | DEEPLENS AGENCY",
    "entreprise": "Deeplens Agency",
    "lieu": "Paris (75)",
@@ -607,7 +626,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-16T12:25:09+00:00",
+   "vu": "2026-12-16T21:44:13+00:00",
    "premiere": "2026-12-16T01:12:02+00:00"
   },
   {
@@ -664,7 +683,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-16T12:25:09+00:00",
+   "vu": "2026-12-16T21:44:13+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -683,7 +702,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-16T12:25:09+00:00",
+   "vu": "2026-12-16T21:44:13+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -835,7 +854,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-16T12:25:09+00:00",
+   "vu": "2026-12-16T21:44:13+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -856,7 +875,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-16T12:25:09+00:00",
+   "vu": "2026-12-16T21:44:13+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
