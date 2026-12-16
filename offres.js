@@ -1,7 +1,26 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "meilleures": [
+  {
+   "titre": "Graphiste Designer H/F - Stage début 2027",
+   "entreprise": "Marquetis & CO",
+   "lieu": "Levallois-Perret (92)",
+   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0AOj3TCpktxYnlO9q-4H5ObZXU9NxiEaKV296Gyp8tsYcCHEFxLbhzpXmTM21NG8sqctfNCPmEYc1BebLP3yMCP4WbHZZD2-N2opiST7SavPRMZBczTAEVQ1_-RXJPD1NCI44bjzWIg5Rp99omsJ2pZUSsABjhMz0VqMuI5APdnRq3Y7ccaF6lRqtRFhZfmZLd7POXaDfNN3c8LtGQYPZWlCqhz8KX52xo49lxpxzqSU-McOqpJggfkaWjrTpNiVnlkOTVWagfLAU9rgwO7w-epJVm_l91NfOraSA4SOyujiUmq5qFiW29yZyeJ0jp-8pPsma4iGkVAxqIvMzSAjHh2pgCl4ozaN3_2s_ZNkFSzyLhC3y6DyClhaKC4sgRD0urtdXUyFh3kQTw85rCHZH9JC1GRHMFP560iGUjORPO-biJY1VaK3fIeA1LQQNIdyu73v1JbGtJb7VYYm6KKMbhPBlz_UdDvlQSeCBUVJ2FTJ3JinNsbyLONSQO_k601HdP3Gc4CTEH7hpHsPdeON14Bjo_0fiVs4K5tT-WgMvxnTtHjclanY0adlj0WiX2pHxDYstTPx2CzIKtQ2ae-RYcIngdNXQFlMUy1lLwH1LHZZBYzmGq7dpXF5xUp0OyJ67KT0wZvud8MIGIDT9tBeKAiXaIoFb6kEhhg8v40jmtxvwWHwCAKv576XpD6lS7Uio9OTmZXzBvkHWZI-MBuC0bjIL9f3cVzz334iwk7otW5nPmJ1iqlaln56jfUOsjbbN7koBioicvZBUzo7H6t8qN61fQwGAXnma7Gg-aetN5YbuPndn19x53ZLaxxr1SmnECdmzyOveeTEQwKcB6yK75qkeUVD2xJlIOOCrBfRB65eJ4t0OmP1A1Zi2H1Gf69puY%3D&rm=2&xkcb=SoBR6_M2b4KI43XYKx0LbzkdCdPP&jsa=5636&camk=aMELOn-zddME-MtG5x2OAw%3D%3D&tmtk=1k9o11mc2ieol801&gdfvj=1&plid=indeed-jobalert&alid=6afefc2704a2d14154c9adf8&fvj=1&g1tAS=true",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : 2027",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 80,
+   "vu": "2026-12-16T01:12:02+00:00",
+   "premiere": "2026-12-16T01:12:02+00:00"
+  },
   {
    "titre": "Graphiste Designer H/F - Stage début 2027",
    "entreprise": "Marquetis & CO",
@@ -284,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-15T05:08:03+00:00",
+   "vu": "2026-12-16T01:12:02+00:00",
    "premiere": "2026-12-15T05:08:03+00:00"
   },
   {
@@ -341,7 +360,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-15T05:08:03+00:00",
+   "vu": "2026-12-16T01:12:02+00:00",
    "premiere": "2026-12-11T20:53:37+00:00"
   },
   {
@@ -573,6 +592,25 @@ window.STAGES = {
    "premiere": "2026-11-20T20:19:57+00:00"
   },
   {
+   "titre": "Stage – Content Creator & Video Editor (F/H) | DEEPLENS AGENCY",
+   "entreprise": "Deeplens Agency",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=2591e97f423a724c",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 60,
+   "vu": "2026-12-16T01:12:02+00:00",
+   "premiere": "2026-12-16T01:12:02+00:00"
+  },
+  {
    "titre": "Vidéaste & Monteur Vidéo – Stage H/F",
    "entreprise": "MZ FACTORY",
    "lieu": "Paris (75)",
@@ -626,7 +664,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-15T05:08:03+00:00",
+   "vu": "2026-12-16T01:12:02+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -645,7 +683,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-15T05:08:03+00:00",
+   "vu": "2026-12-16T01:12:02+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -664,7 +702,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-15T05:08:03+00:00",
+   "vu": "2026-12-16T01:12:02+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
@@ -763,25 +801,6 @@ window.STAGES = {
    "premiere": "2026-11-20T20:19:57+00:00"
   },
   {
-   "titre": "STAGE - Assistant Création H/F",
-   "entreprise": "Hermès Paris",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=3e57a16a2d75287f",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 60,
-   "vu": "2026-11-24T17:45:07+00:00",
-   "premiere": "2026-11-20T20:19:57+00:00"
-  },
-  {
    "titre": "Social Media & Creative Intern (x/f/m)",
    "entreprise": "Doctolib",
    "lieu": "Milan",
@@ -816,7 +835,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-15T05:08:03+00:00",
+   "vu": "2026-12-16T01:12:02+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -837,7 +856,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-15T05:08:03+00:00",
+   "vu": "2026-12-16T01:12:02+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -1218,44 +1237,6 @@ window.STAGES = {
    ],
    "score": 30,
    "vu": "2026-11-26T23:54:46+00:00",
-   "premiere": "2026-11-20T20:19:57+00:00"
-  },
-  {
-   "titre": "Stage de Fin d'Études (PFE) - Assistant Chargé de Projet H/F",
-   "entreprise": "Spie batignolles",
-   "lieu": "Marquette-lez-Lille (59)",
-   "url": "https://fr.indeed.com/viewjob?jk=a3c95f18a993886a",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-11-24T17:45:07+00:00",
-   "premiere": "2026-11-20T20:19:57+00:00"
-  },
-  {
-   "titre": "Offre de Stage – Assistant(e) Communication",
-   "entreprise": "Licols And Co",
-   "lieu": "Saint-André-lez-Lille (59)",
-   "url": "https://fr.indeed.com/viewjob?jk=25031038b97db382",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-11-24T17:45:07+00:00",
    "premiere": "2026-11-20T20:19:57+00:00"
   }
  ],
