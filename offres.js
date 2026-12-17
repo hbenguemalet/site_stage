@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "meilleures": [
   {
    "titre": "Graphiste Designer H/F - Stage début 2027",
@@ -250,25 +250,6 @@ window.STAGES = {
    "premiere": "2026-11-23T21:25:27+00:00"
   },
   {
-   "titre": "Stagiaire designer ux-ui - télétravail",
-   "entreprise": "Safe",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0CuVGO3VQJZLPOFt3YlHptpNwJrxr6jjmb6h5xUCH_eQpzix6NAcdIGj3KcfRxqzG6yVqsZ3ZZGTkKTVw0L6DTYCWmw3mSUpyQbeRWLXMrH6q7TFkskmm2thz4XJtKGV_V_DM15f723HNglp7k3-_FHWuOf5I4lXBRFgtltcp6FAGeVU13B0wMunuSRpivSRJcqFI9I7VoAYBT7NWd1Hd0_rHyPFCV8XHixA8N8jhVgSvQhlbNH1_7DOY1WGTGAEY2Q1hK7uE1tK_1-mf3yy6-sHBZ2FJ6abuu_tEt4-bFWkh-CCPvd0u2fykLLyITLhSIwUcEq0J3MQPIDC6BUvf-7YYUsoS3inPQhZr1RT4q_APrQWAtdGZ3q2DNFh-9NNd9iOlrwuluYK0jgpGYTjwxafbnoHgl8mygWDsMSClV6dlAXxD-E3Icf52MYsg0V_a23rkj2Z3KpDeOZdny7-GDJXNR6A16zXlKMzxGt5UN88CkRcmiL6xGRwjcxK3tb-YBY3AyhanBrceUcPEKYkGmHamPQXOn-aViYpeCFkV4OeAdO_T6oshQ3EC5E6Nibpmq-DPlHwMIdi8bI3qZ9-QrQWqvjkr6MZskfsMeQCjLNy0xRKYkxttu7hbyzJ4_Vr3zpcgzC1kwma6lcZUE2UdXn1HLCGAFpRlHTTeTUE2ooWjJgYzRK0N6xnv2QCk7Jq3D7NVqQoBS1zZjE8wfXKoK1_TzAT4sVk-bzo_ZGcPCAFKQEgTBsLi-6LMj9lQpa-N6W87noEDJPJ2KR83DqL1SUaGtq7WmGcBGp4yLkRLleBleaeyfgo1DgGiXJx00CJsru-WXNzk6bE5BNLA-UsYp90VoTvOMdV8ZqhSVzGmXMMf2NKkzQ53T1&rm=2&xkcb=SoCq6_M2bCYdYlgHBT0ybzkdCdPP&jsa=577&camk=aMELOn-zddPbBsJFbUronA%3D%3D&tmtk=1k8284lbhg5f3800&gdfvj=1&plid=indeed-jobalert&alid=6afefc2704a2d14154c9adf8&fvj=1&g1tAS=true",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 80,
-   "vu": "2026-11-25T22:32:57+00:00",
-   "premiere": "2026-11-22T19:40:23+00:00"
-  },
-  {
    "titre": "Stage - Graphiste de production (Jeux de Société & Loisirs Créatifs)",
    "entreprise": "SAVANA",
    "lieu": "Paris (75)",
@@ -303,7 +284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-16T21:44:13+00:00",
+   "vu": "2026-12-17T02:26:11+00:00",
    "premiere": "2026-12-15T05:08:03+00:00"
   },
   {
@@ -360,7 +341,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-16T21:44:13+00:00",
+   "vu": "2026-12-17T02:26:11+00:00",
    "premiere": "2026-12-11T20:53:37+00:00"
   },
   {
@@ -607,7 +588,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-16T21:44:13+00:00",
+   "vu": "2026-12-17T02:26:11+00:00",
    "premiere": "2026-12-16T21:44:13+00:00"
   },
   {
@@ -626,7 +607,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-16T21:44:13+00:00",
+   "vu": "2026-12-17T02:26:11+00:00",
    "premiere": "2026-12-16T01:12:02+00:00"
   },
   {
@@ -683,7 +664,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-16T21:44:13+00:00",
+   "vu": "2026-12-17T02:26:11+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -702,7 +683,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-16T21:44:13+00:00",
+   "vu": "2026-12-17T02:26:11+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -801,25 +782,6 @@ window.STAGES = {
    "premiere": "2026-11-24T17:45:07+00:00"
   },
   {
-   "titre": "Stage montage vidéo (H/F) – Télétravail majoritaire",
-   "entreprise": "Noxcira Candle",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=2a4762dde99aa614",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 60,
-   "vu": "2026-11-25T22:32:57+00:00",
-   "premiere": "2026-11-20T20:19:57+00:00"
-  },
-  {
    "titre": "Social Media & Creative Intern (x/f/m)",
    "entreprise": "Doctolib",
    "lieu": "Milan",
@@ -854,7 +816,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-16T21:44:13+00:00",
+   "vu": "2026-12-17T02:26:11+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -875,7 +837,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-16T21:44:13+00:00",
+   "vu": "2026-12-17T02:26:11+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -1200,25 +1162,6 @@ window.STAGES = {
    "score": 30,
    "vu": "2026-11-27T18:59:34+00:00",
    "premiere": "2026-11-23T21:25:27+00:00"
-  },
-  {
-   "titre": "Stage — Assistant(e) E-commerce & Webmarketing (H/F)",
-   "entreprise": "VALEGE LINGERIE",
-   "lieu": "Levallois-Perret (92)",
-   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0CrajyamO12mVkSlDukuuPJgYp7_Wp8aL1o37cczkF4AxjUoQ4kgx2aZM7PTVjGSa0ktHhOvbUCBS2LB6R8I_HxZL8FBfsqrfW68UGjo3rf62B0iktDoWafMFWVVSOjSKpcMzgPAkIw3Fe-q2GbHqEc37A-EMjiEsXljkgx6Yu3xNH9m8yR7uufamYrIY9kIPtuBd_-rkrOJorRJ1F8v_yJV-xad5hYKZ1U13SndRg2UX_b93K0vTkX2OyBIyGMm_E2yf3DWSWw394ptNkZ7S18zhMhcmSizZohH0F0iUBRs-bRmsGtVIAU5IzWoRGry69YloZj6KqewnueHdeIjONiTLpoumx8a9lDyxG-WzET10f0_phDanpGi7QTnlrUNe2TYn8SUxxwFU0pyvqJnRA-lsRXCvgW3gnn_6OlJeQFVapNrIgQ3O8Josw9UmmZdn52tXOBq7I9Uj5l1zlUovKXOk0p5KFJLMv5Q7wfOVGXOXLtkyTJ1jAxIPcQhv5zHa3mXVnwMhEr7gV_nZdoJ54Qr1SJaHnKLbuKvI2yMNnImlw7QZ438pQzQ5g1W8G5IMxZqkfc9zzuVxbAzyk-bYpwHklOjYDp8LcI_2RojyZeC-RFe4vTIOyoHPMyRy2_q0yVqkdXSFZUvZy65BTNSfShAvDK_hjFIavix4En4CQskrRkEBCczphFSszkBdulAPELzVIia4yOnOQLlHYeGjX9L_6KbvS9S5cxmZgnO82kXlndOI49ZUmYa-HXudoqevxdKVq6oUEFba2Z9svwTdI1FKM0ivMugTy6BpmEiMxwVmUzKrmavC5_bebZs6tCTngY1eVbLkak2WCMX5ANifm9_NTR3Y1YfH0%3D&rm=2&xkcb=SoC06_M2bCYdYeAHBT0TbzkdCdPP&jsa=630&camk=aMELOn-zddMMdZkHEelGJg%3D%3D&tmtk=1k8284lbhg5f3800&gdfvj=1&plid=indeed-jobalert&alid=6afefc2704a2d14154c9adf8&fvj=1&g1tAS=true",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-11-25T22:32:57+00:00",
-   "premiere": "2026-11-22T19:40:23+00:00"
   },
   {
    "titre": "Un(e) stagiaire Marketing & Content chez Siestify (STATION F).",
