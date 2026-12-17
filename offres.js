@@ -284,7 +284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-17T16:35:11+00:00",
+   "vu": "2026-12-17T21:13:57+00:00",
    "premiere": "2026-12-15T05:08:03+00:00"
   },
   {
@@ -341,7 +341,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-17T16:35:11+00:00",
+   "vu": "2026-12-17T21:13:57+00:00",
    "premiere": "2026-12-11T20:53:37+00:00"
   },
   {
@@ -588,7 +588,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-17T16:35:11+00:00",
+   "vu": "2026-12-17T21:13:57+00:00",
    "premiere": "2026-12-16T21:44:13+00:00"
   },
   {
@@ -607,7 +607,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-17T16:35:11+00:00",
+   "vu": "2026-12-17T21:13:57+00:00",
    "premiere": "2026-12-16T01:12:02+00:00"
   },
   {
@@ -664,7 +664,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-17T16:35:11+00:00",
+   "vu": "2026-12-17T21:13:57+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -683,7 +683,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-17T16:35:11+00:00",
+   "vu": "2026-12-17T21:13:57+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -816,7 +816,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-17T16:35:11+00:00",
+   "vu": "2026-12-17T21:13:57+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -837,7 +837,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-17T16:35:11+00:00",
+   "vu": "2026-12-17T21:13:57+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -858,6 +858,63 @@ window.STAGES = {
    "score": 40,
    "vu": "2026-12-09T05:46:22+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
+  },
+  {
+   "titre": "Assistant controleur de gestion (Stage 6 mois)",
+   "entreprise": "Decathlon United",
+   "lieu": "Lille (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=d20c5c94f464162a",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-17T21:13:57+00:00",
+   "premiere": "2026-12-17T21:13:57+00:00"
+  },
+  {
+   "titre": "Assistant Marketing & Communication H/F STAGE 6 MOIS",
+   "entreprise": "BZB",
+   "lieu": "Roubaix (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=8f03d09ef587ffb6",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-17T21:13:57+00:00",
+   "premiere": "2026-12-17T21:13:57+00:00"
+  },
+  {
+   "titre": "un(e) Community Manager stagiaire (H/F)",
+   "entreprise": "Intuition Software",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=4fb09421b47632ef",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-17T21:13:57+00:00",
+   "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
    "titre": "Stage Assistant(e) Chef(fe) de projets Éolien",
