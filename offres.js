@@ -269,6 +269,25 @@ window.STAGES = {
    "premiere": "2026-11-21T17:32:49+00:00"
   },
   {
+   "titre": "Practicante diseño de interiores / Design Intern",
+   "entreprise": "Stay Unique",
+   "lieu": "Barcelona, Barcelona provincia",
+   "url": "https://fr.indeed.com/viewjob?jk=bfcf87df021952eb",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 75,
+   "vu": "2026-12-18T18:54:53+00:00",
+   "premiere": "2026-12-18T18:54:53+00:00"
+  },
+  {
    "titre": "Stagiaire graphiste print & digital (H/F)",
    "entreprise": "Maisons & Manufactures",
    "lieu": "Paris 2e (75)",
@@ -284,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-18T13:52:49+00:00",
+   "vu": "2026-12-18T18:54:53+00:00",
    "premiere": "2026-12-15T05:08:03+00:00"
   },
   {
@@ -341,7 +360,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-18T13:52:49+00:00",
+   "vu": "2026-12-18T18:54:53+00:00",
    "premiere": "2026-12-11T20:53:37+00:00"
   },
   {
@@ -588,7 +607,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T13:52:49+00:00",
+   "vu": "2026-12-18T18:54:53+00:00",
    "premiere": "2026-12-16T21:44:13+00:00"
   },
   {
@@ -607,7 +626,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T13:52:49+00:00",
+   "vu": "2026-12-18T18:54:53+00:00",
    "premiere": "2026-12-16T01:12:02+00:00"
   },
   {
@@ -664,7 +683,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T13:52:49+00:00",
+   "vu": "2026-12-18T18:54:53+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -683,7 +702,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T13:52:49+00:00",
+   "vu": "2026-12-18T18:54:53+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -816,7 +835,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T13:52:49+00:00",
+   "vu": "2026-12-18T18:54:53+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -837,7 +856,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-18T13:52:49+00:00",
+   "vu": "2026-12-18T18:54:53+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -860,6 +879,25 @@ window.STAGES = {
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
+   "titre": "Stage en communication dans l'événementiel",
+   "entreprise": "Effet groupe",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=ffa96bc6a1e88f63",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-18T18:54:53+00:00",
+   "premiere": "2026-12-18T18:54:53+00:00"
+  },
+  {
    "titre": "Assistant controleur de gestion (Stage 6 mois)",
    "entreprise": "Decathlon United",
    "lieu": "Lille (59)",
@@ -875,7 +913,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-18T13:52:49+00:00",
+   "vu": "2026-12-18T18:54:53+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
@@ -894,7 +932,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-18T13:52:49+00:00",
+   "vu": "2026-12-18T18:54:53+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
@@ -913,7 +951,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-18T13:52:49+00:00",
+   "vu": "2026-12-18T18:54:53+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
