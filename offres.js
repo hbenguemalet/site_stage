@@ -284,7 +284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
@@ -303,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-12-15T05:08:03+00:00"
   },
   {
@@ -360,7 +360,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-12-11T20:53:37+00:00"
   },
   {
@@ -535,25 +535,6 @@ window.STAGES = {
    "premiere": "2026-11-24T17:45:07+00:00"
   },
   {
-   "titre": "Stagiaire graphiste H/F",
-   "entreprise": "Le Fridge Comedy Club",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=b5c490a923634a11",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 75,
-   "vu": "2026-11-27T18:59:34+00:00",
-   "premiere": "2026-11-20T20:19:57+00:00"
-  },
-  {
    "titre": "Stage Montage vidéo & Création de contenus (H/F)",
    "entreprise": "Catchapa",
    "lieu": "Paris (75)",
@@ -573,25 +554,6 @@ window.STAGES = {
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
-   "titre": "Stage création vidéo et contenu digital",
-   "entreprise": "Douces Maternelles",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=579d6fa9c1c12e57",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 65,
-   "vu": "2026-11-27T18:59:34+00:00",
-   "premiere": "2026-11-20T20:19:57+00:00"
-  },
-  {
    "titre": "Stage - Assistant.e Directeur.rice Artistique",
    "entreprise": "DC Company",
    "lieu": "Paris (75)",
@@ -607,7 +569,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-12-16T21:44:13+00:00"
   },
   {
@@ -626,7 +588,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-12-16T01:12:02+00:00"
   },
   {
@@ -683,7 +645,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -702,7 +664,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -835,7 +797,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -856,7 +818,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -894,7 +856,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
@@ -913,7 +875,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
@@ -932,7 +894,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
@@ -951,7 +913,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-18T18:54:53+00:00",
+   "vu": "2026-12-18T22:48:11+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
@@ -1200,44 +1162,6 @@ window.STAGES = {
    "score": 30,
    "vu": "2026-11-28T18:57:45+00:00",
    "premiere": "2026-11-25T02:29:39+00:00"
-  },
-  {
-   "titre": "Stage - Assistant.e chef.fe de projet développement & conception de lieux de travail HOWEL - 6 mois",
-   "entreprise": "Aventim",
-   "lieu": "Wasquehal (59)",
-   "url": "https://fr.indeed.com/viewjob?jk=974c00c777ce5f0b",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-11-27T18:59:34+00:00",
-   "premiere": "2026-11-25T02:29:39+00:00"
-  },
-  {
-   "titre": "Stage assistant administratif H/F",
-   "entreprise": "Axeo Services Lille Nord",
-   "lieu": "Lille (59)",
-   "url": "https://fr.indeed.com/viewjob?jk=2dd360baee9ed855",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-11-27T18:59:34+00:00",
-   "premiere": "2026-11-23T21:25:27+00:00"
   },
   {
    "titre": "Un(e) stagiaire Marketing & Content chez Siestify (STATION F).",
