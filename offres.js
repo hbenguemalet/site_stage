@@ -250,25 +250,6 @@ window.STAGES = {
    "premiere": "2026-11-23T21:25:27+00:00"
   },
   {
-   "titre": "Stage - Graphiste de production (Jeux de Société & Loisirs Créatifs)",
-   "entreprise": "SAVANA",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=ef85c3e7c2d8eae3",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 80,
-   "vu": "2026-11-28T18:57:45+00:00",
-   "premiere": "2026-11-21T17:32:49+00:00"
-  },
-  {
    "titre": "Practicante diseño de interiores / Design Intern",
    "entreprise": "Stay Unique",
    "lieu": "Barcelona, Barcelona provincia",
@@ -284,7 +265,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
@@ -303,7 +284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-15T05:08:03+00:00"
   },
   {
@@ -360,7 +341,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-11T20:53:37+00:00"
   },
   {
@@ -569,7 +550,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-16T21:44:13+00:00"
   },
   {
@@ -588,7 +569,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-16T01:12:02+00:00"
   },
   {
@@ -664,7 +645,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -797,7 +778,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -818,7 +799,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -856,7 +837,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-19T02:10:45+00:00"
   },
   {
@@ -875,7 +856,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-19T02:10:45+00:00"
   },
   {
@@ -894,7 +875,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
@@ -913,7 +894,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
@@ -932,7 +913,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
@@ -951,7 +932,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-19T18:26:26+00:00",
+   "vu": "2026-12-19T22:09:10+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
@@ -1162,63 +1143,6 @@ window.STAGES = {
    "score": 30,
    "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-12-04T08:37:56+00:00"
-  },
-  {
-   "titre": "stage Assistant(e) communication et événementiel H/F - max 44 jours",
-   "entreprise": "Theatre moderne",
-   "lieu": "Lille (59)",
-   "url": "https://fr.indeed.com/viewjob?jk=58e6d5d0089d6479",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-11-28T18:57:45+00:00",
-   "premiere": "2026-11-25T17:10:41+00:00"
-  },
-  {
-   "titre": "Assistant Contrôleur de Gestion - Stage H/F",
-   "entreprise": "La Redoute",
-   "lieu": "Roubaix (59)",
-   "url": "https://fr.indeed.com/viewjob?jk=ea0bfa4413dd7396",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-11-28T18:57:45+00:00",
-   "premiere": "2026-11-25T02:29:39+00:00"
-  },
-  {
-   "titre": "Un(e) stagiaire Marketing & Content chez Siestify (STATION F).",
-   "entreprise": "Siestify",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=2776e2b0a2350bbf",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-11-28T18:57:45+00:00",
-   "premiere": "2026-11-20T20:19:57+00:00"
   }
  ],
  "liens": [
