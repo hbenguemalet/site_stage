@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "meilleures": [
   {
    "titre": "Graphiste Designer H/F - Stage début 2027",
@@ -284,7 +284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-18T22:48:11+00:00",
+   "vu": "2026-12-19T02:10:45+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
@@ -303,7 +303,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-18T22:48:11+00:00",
+   "vu": "2026-12-19T02:10:45+00:00",
    "premiere": "2026-12-15T05:08:03+00:00"
   },
   {
@@ -360,7 +360,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-18T22:48:11+00:00",
+   "vu": "2026-12-19T02:10:45+00:00",
    "premiere": "2026-12-11T20:53:37+00:00"
   },
   {
@@ -569,7 +569,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T22:48:11+00:00",
+   "vu": "2026-12-19T02:10:45+00:00",
    "premiere": "2026-12-16T21:44:13+00:00"
   },
   {
@@ -588,7 +588,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T22:48:11+00:00",
+   "vu": "2026-12-19T02:10:45+00:00",
    "premiere": "2026-12-16T01:12:02+00:00"
   },
   {
@@ -664,7 +664,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T22:48:11+00:00",
+   "vu": "2026-12-19T02:10:45+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -797,7 +797,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-18T22:48:11+00:00",
+   "vu": "2026-12-19T02:10:45+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -818,7 +818,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-18T22:48:11+00:00",
+   "vu": "2026-12-19T02:10:45+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -841,6 +841,44 @@ window.STAGES = {
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
+   "titre": "Assistant.e Administration des ventes (stage) (H/F)",
+   "entreprise": "Tape à l'oeil",
+   "lieu": "Wasquehal (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=de8eb993a47df3af",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-19T02:10:45+00:00",
+   "premiere": "2026-12-19T02:10:45+00:00"
+  },
+  {
+   "titre": "ASSISTANT GERANT DE PORTEFEUILLE - Stage F/H",
+   "entreprise": "AG2R La Mondiale",
+   "lieu": "Lille (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=a17635f1e33deeda",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-19T02:10:45+00:00",
+   "premiere": "2026-12-19T02:10:45+00:00"
+  },
+  {
    "titre": "Stage en communication dans l'événementiel",
    "entreprise": "Effet groupe",
    "lieu": "Paris (75)",
@@ -856,7 +894,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-18T22:48:11+00:00",
+   "vu": "2026-12-19T02:10:45+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
@@ -875,7 +913,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-18T22:48:11+00:00",
+   "vu": "2026-12-19T02:10:45+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
@@ -894,7 +932,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-18T22:48:11+00:00",
+   "vu": "2026-12-19T02:10:45+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
@@ -913,7 +951,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-18T22:48:11+00:00",
+   "vu": "2026-12-19T02:10:45+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
