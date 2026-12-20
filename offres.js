@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "meilleures": [
   {
    "titre": "Graphiste Designer H/F - Stage début 2027",
@@ -265,7 +265,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-19T22:09:10+00:00",
+   "vu": "2026-12-20T00:57:57+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
@@ -284,7 +284,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-19T22:09:10+00:00",
+   "vu": "2026-12-20T00:57:57+00:00",
    "premiere": "2026-12-15T05:08:03+00:00"
   },
   {
@@ -341,7 +341,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 75,
-   "vu": "2026-12-19T22:09:10+00:00",
+   "vu": "2026-12-20T00:57:57+00:00",
    "premiere": "2026-12-11T20:53:37+00:00"
   },
   {
@@ -645,7 +645,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-19T22:09:10+00:00",
+   "vu": "2026-12-20T00:57:57+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
@@ -778,7 +778,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-19T22:09:10+00:00",
+   "vu": "2026-12-20T00:57:57+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -799,7 +799,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-19T22:09:10+00:00",
+   "vu": "2026-12-20T00:57:57+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -822,6 +822,101 @@ window.STAGES = {
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
+   "titre": "Stage Assistant Produits F/H Electroménager",
+   "entreprise": "ORGANISATION INTRA GROUPE DES ACHATS",
+   "lieu": "Villeneuve-d'Ascq (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=89edee786a6c061f",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-20T00:57:57+00:00",
+   "premiere": "2026-12-20T00:57:57+00:00"
+  },
+  {
+   "titre": "Stage Assistant produits texile F/H",
+   "entreprise": "ORGANISATION INTRA GROUPE DES ACHATS",
+   "lieu": "Villeneuve-d'Ascq (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=bf9c0331d4f58d73",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-20T00:57:57+00:00",
+   "premiere": "2026-12-20T00:57:57+00:00"
+  },
+  {
+   "titre": "Stage Assistant Community Manager",
+   "entreprise": "Resalib",
+   "lieu": "Villeneuve-d'Ascq (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=3a907084a271910d",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-20T00:57:57+00:00",
+   "premiere": "2026-12-20T00:57:57+00:00"
+  },
+  {
+   "titre": "Assistant marketing stagiaire - ugc distribution h/f",
+   "entreprise": "UGC",
+   "lieu": "Neuilly-sur-Seine (92)",
+   "url": "https://fr.indeed.com/viewjob?jk=c06dcd8c472af44a",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-20T00:57:57+00:00",
+   "premiere": "2026-12-20T00:57:57+00:00"
+  },
+  {
+   "titre": "Stage : Assistant Qualité (H/F) - 4 à 6 mois",
+   "entreprise": "Lesaffre",
+   "lieu": "Marcq-en-Barœul (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=546f7517964e50f6",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-20T00:57:57+00:00",
+   "premiere": "2026-12-20T00:57:57+00:00"
+  },
+  {
    "titre": "Assistant.e Administration des ventes (stage) (H/F)",
    "entreprise": "Tape à l'oeil",
    "lieu": "Wasquehal (59)",
@@ -837,7 +932,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-19T22:09:10+00:00",
+   "vu": "2026-12-20T00:57:57+00:00",
    "premiere": "2026-12-19T02:10:45+00:00"
   },
   {
@@ -856,7 +951,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-19T22:09:10+00:00",
+   "vu": "2026-12-20T00:57:57+00:00",
    "premiere": "2026-12-19T02:10:45+00:00"
   },
   {
@@ -875,7 +970,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-19T22:09:10+00:00",
+   "vu": "2026-12-20T00:57:57+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
@@ -894,7 +989,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-19T22:09:10+00:00",
+   "vu": "2026-12-20T00:57:57+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
@@ -913,7 +1008,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-19T22:09:10+00:00",
+   "vu": "2026-12-20T00:57:57+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
@@ -932,7 +1027,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-19T22:09:10+00:00",
+   "vu": "2026-12-20T00:57:57+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
   },
   {
