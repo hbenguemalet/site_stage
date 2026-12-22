@@ -3,6 +3,25 @@ window.STAGES = {
  "date": "2026-12-22",
  "meilleures": [
   {
+   "titre": "Stage – Assistant(e) post-production / Montage & Motion Design (H/F)",
+   "entreprise": "WMH Project",
+   "lieu": "Courbevoie (92)",
+   "url": "https://fr.indeed.com/viewjob?jk=c67079ef6d04b311",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 80,
+   "vu": "2026-12-22T21:58:17+00:00",
+   "premiere": "2026-12-22T21:58:17+00:00"
+  },
+  {
    "titre": "Graphiste Designer H/F - Stage début 2027",
    "entreprise": "Marquetis & CO",
    "lieu": "Levallois-Perret (92)",
@@ -474,7 +493,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-22T16:46:09+00:00",
+   "vu": "2026-12-22T21:58:17+00:00",
    "premiere": "2026-12-22T16:46:09+00:00"
   },
   {
@@ -702,7 +721,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-22T16:46:09+00:00",
+   "vu": "2026-12-22T21:58:17+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -723,7 +742,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-22T16:46:09+00:00",
+   "vu": "2026-12-22T21:58:17+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -746,6 +765,44 @@ window.STAGES = {
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
+   "titre": "Assistant Chef de projet Digital en stage F/H",
+   "entreprise": "AUCHAN RETAIL SERVICES",
+   "lieu": "Villeneuve-d'Ascq (59)",
+   "url": "https://fr.indeed.com/viewjob?jk=d3d7879c0c8d3e75",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-22T21:58:17+00:00",
+   "premiere": "2026-12-22T21:58:17+00:00"
+  },
+  {
+   "titre": "Stage assistant administratif et Community manager H/F",
+   "entreprise": "Artisa",
+   "lieu": "Paris (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=987a5ff930e71dfe",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-22T21:58:17+00:00",
+   "premiere": "2026-12-22T21:58:17+00:00"
+  },
+  {
    "titre": "Stage Assistant Community Manager",
    "entreprise": "Marine Jacques EI",
    "lieu": "Lille (59)",
@@ -761,7 +818,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-22T16:46:09+00:00",
+   "vu": "2026-12-22T21:58:17+00:00",
    "premiere": "2026-12-21T18:57:28+00:00"
   },
   {
@@ -818,7 +875,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-21T18:57:28+00:00",
+   "vu": "2026-12-22T21:58:17+00:00",
    "premiere": "2026-12-20T00:57:57+00:00"
   },
   {
@@ -856,7 +913,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-21T18:57:28+00:00",
+   "vu": "2026-12-22T21:58:17+00:00",
    "premiere": "2026-12-20T00:57:57+00:00"
   },
   {
@@ -913,7 +970,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-22T16:46:09+00:00",
+   "vu": "2026-12-22T21:58:17+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
