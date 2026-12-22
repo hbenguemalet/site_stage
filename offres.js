@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "meilleures": [
   {
    "titre": "Graphiste Designer H/F - Stage début 2027",
@@ -459,44 +459,6 @@ window.STAGES = {
    "premiere": "2026-12-02T10:53:59+00:00"
   },
   {
-   "titre": "STAGIAIRE - Graphiste",
-   "entreprise": "Belrest",
-   "lieu": "Bruxelles",
-   "url": "https://fr.indeed.com/viewjob?jk=e0d5832b69acdcfc",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 75,
-   "vu": "2026-11-30T22:36:29+00:00",
-   "premiere": "2026-11-25T22:21:19+00:00"
-  },
-  {
-   "titre": "Stagiaire en graphisme (H/F/X)",
-   "entreprise": "Maison des Cultures de Saint-Gilles",
-   "lieu": "Bruxelles Saint-Gilles",
-   "url": "https://fr.indeed.com/viewjob?jk=a2ae91f762281915",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 75,
-   "vu": "2026-11-30T22:36:29+00:00",
-   "premiere": "2026-11-24T17:45:07+00:00"
-  },
-  {
    "titre": "Stage Montage vidéo & Création de contenus (H/F)",
    "entreprise": "Catchapa",
    "lieu": "Paris (75)",
@@ -759,7 +721,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-21T18:57:28+00:00",
+   "vu": "2026-12-22T01:25:36+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -780,7 +742,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-21T18:57:28+00:00",
+   "vu": "2026-12-22T01:25:36+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -818,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-21T18:57:28+00:00",
+   "vu": "2026-12-22T01:25:36+00:00",
    "premiere": "2026-12-21T18:57:28+00:00"
   },
   {
@@ -970,7 +932,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-21T18:57:28+00:00",
+   "vu": "2026-12-22T01:25:36+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
