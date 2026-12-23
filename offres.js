@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-23T09:59:15+00:00",
+   "vu": "2026-12-23T17:17:29+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -172,25 +172,6 @@ window.STAGES = {
    "score": 80,
    "vu": "2026-12-07T21:54:04+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
-  },
-  {
-   "titre": "Stagiaire designer ux-ui - télétravail",
-   "entreprise": "Safe",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0CuVGO3VQJZLPOFt3YlHptpNwJrxr6jjmb6h5xUCH_eQpzix6NAcdIGj3KcfRxqzG6yVqsZ3ZZGTkKTVw0L6DTYCWmw3mSUpyQbeRWLXMrH6q7TFkskmm2thz4XJtKGV_V_DM15f723HNglp7k3-_FHWuOf5I4lXBRFgtltcp6FAGeVU13B0wMunuSRpivSRJcqFI9I7VoAYBT7NWd1Hd0_rHyPFCV8XHiZnO526UJ5bBIyA3PIJ7RPuMc5bqPC_fFsdX-GioTGpjD_WatFYTvBKJTlc_3fGoVYec1oe1xLamACqMFBNKX3w5dtCLUDaVixz-uNr5W2IGtmCiCkVrIhZmjmQFm4gl3auUJ3_JQG1V89UHJSk8rrJlq_CM1uhIv-mdF6VPkWclq1K-V4qoJ5dlm0sKxtKZFsKOWY9BAdI3gEkidmPhlbQAWD9bfN-x78Prv8M7lXg9-hS0XNVoIg5R-Ptj4R0eTfyCIyDFnpgm62RStXusqTlu94cDyaHAASb_7PxSJGy132y4W6OFeccoKTcNt3HxTSQINus4jnhXN_Sav_GCAoR7cPFv27D9eyCPluvB4o5cTsyPpFoGTODBo-7T46h_JyKm6-Bu2di07OJi5lyzKE_p_boS9g8CI42y1KjysDHw497uJUQgUqhjuU6umMXQo0WVzc9hgmwcpJApX60CyE9eHeNJTvdEg7H-tj6EeBsBNUJmVKzNNoiRCqbU45p_XHXZEKEDd6b31DcdNFj_ht-zNGuVnY2bYvCYDz7GrjV7JeCS5UjzxCRPbzPV2AqiRO_6bLRJXhQ3JPGx9ePlfSJcl8O5teLuYOvGPuiBIefg8CrnZFC66OFK5r8zqGkShMncZbdj3IztXqQZtUd1hv&rm=2&xkcb=SoCh6_M2bUbCpXVyRZ0LbzkdCdPP&jsa=372&camk=aMELOn-zddPbBsJFbUronA%3D%3D&tmtk=1k8k9jbjfieol800&gdfvj=1&plid=indeed-jobalert&alid=6afefc2704a2d14154c9adf8&fvj=1&g1tAS=true",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 80,
-   "vu": "2026-12-02T10:53:59+00:00",
-   "premiere": "2026-12-02T10:53:59+00:00"
   },
   {
    "titre": "Graphiste / Assistant designer graphique en stage F/H",
@@ -493,7 +474,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T09:59:15+00:00",
+   "vu": "2026-12-23T17:17:29+00:00",
    "premiere": "2026-12-22T16:46:09+00:00"
   },
   {
@@ -721,7 +702,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T09:59:15+00:00",
+   "vu": "2026-12-23T17:17:29+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -742,7 +723,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T09:59:15+00:00",
+   "vu": "2026-12-23T17:17:29+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -780,7 +761,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T09:59:15+00:00",
+   "vu": "2026-12-23T17:17:29+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -799,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T09:59:15+00:00",
+   "vu": "2026-12-23T17:17:29+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -818,7 +799,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T09:59:15+00:00",
+   "vu": "2026-12-23T17:17:29+00:00",
    "premiere": "2026-12-21T18:57:28+00:00"
   },
   {
@@ -875,7 +856,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T09:59:15+00:00",
+   "vu": "2026-12-23T17:17:29+00:00",
    "premiere": "2026-12-20T00:57:57+00:00"
   },
   {
@@ -913,7 +894,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T09:59:15+00:00",
+   "vu": "2026-12-23T17:17:29+00:00",
    "premiere": "2026-12-20T00:57:57+00:00"
   },
   {
@@ -970,7 +951,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T09:59:15+00:00",
+   "vu": "2026-12-23T17:17:29+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
