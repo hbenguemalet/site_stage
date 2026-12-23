@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-23T17:17:29+00:00",
+   "vu": "2026-12-23T21:59:12+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -440,6 +440,25 @@ window.STAGES = {
    "premiere": "2026-12-02T10:53:59+00:00"
   },
   {
+   "titre": "Stage – Création & décoration sur céramique / Service en café PARIS",
+   "entreprise": "CERAMICAFE GENEVIEVE",
+   "lieu": "Paris 11e (75)",
+   "url": "https://fr.indeed.com/viewjob?jk=5ae62943a8bc72f9",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 65,
+   "vu": "2026-12-23T21:59:12+00:00",
+   "premiere": "2026-12-23T21:59:12+00:00"
+  },
+  {
    "titre": "Stage Montage vidéo & Création de contenus (H/F)",
    "entreprise": "Catchapa",
    "lieu": "Paris (75)",
@@ -474,7 +493,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T17:17:29+00:00",
+   "vu": "2026-12-23T21:59:12+00:00",
    "premiere": "2026-12-22T16:46:09+00:00"
   },
   {
@@ -702,7 +721,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-23T17:17:29+00:00",
+   "vu": "2026-12-23T21:59:12+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -723,7 +742,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-23T17:17:29+00:00",
+   "vu": "2026-12-23T21:59:12+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -761,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T17:17:29+00:00",
+   "vu": "2026-12-23T21:59:12+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -780,7 +799,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T17:17:29+00:00",
+   "vu": "2026-12-23T21:59:12+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -799,7 +818,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T17:17:29+00:00",
+   "vu": "2026-12-23T21:59:12+00:00",
    "premiere": "2026-12-21T18:57:28+00:00"
   },
   {
@@ -856,7 +875,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T17:17:29+00:00",
+   "vu": "2026-12-23T21:59:12+00:00",
    "premiere": "2026-12-20T00:57:57+00:00"
   },
   {
@@ -894,7 +913,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T17:17:29+00:00",
+   "vu": "2026-12-23T21:59:12+00:00",
    "premiere": "2026-12-20T00:57:57+00:00"
   },
   {
@@ -951,7 +970,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-23T17:17:29+00:00",
+   "vu": "2026-12-23T21:59:12+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
