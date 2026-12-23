@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "meilleures": [
   {
    "titre": "Stage – Assistant(e) post-production / Montage & Motion Design (H/F)",
@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-22T21:58:17+00:00",
+   "vu": "2026-12-23T02:20:46+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -493,7 +493,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-22T21:58:17+00:00",
+   "vu": "2026-12-23T02:20:46+00:00",
    "premiere": "2026-12-22T16:46:09+00:00"
   },
   {
@@ -721,7 +721,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-22T21:58:17+00:00",
+   "vu": "2026-12-23T02:20:46+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -742,7 +742,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-22T21:58:17+00:00",
+   "vu": "2026-12-23T02:20:46+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -780,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-22T21:58:17+00:00",
+   "vu": "2026-12-23T02:20:46+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -799,7 +799,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-22T21:58:17+00:00",
+   "vu": "2026-12-23T02:20:46+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -818,7 +818,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-22T21:58:17+00:00",
+   "vu": "2026-12-23T02:20:46+00:00",
    "premiere": "2026-12-21T18:57:28+00:00"
   },
   {
@@ -875,7 +875,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-22T21:58:17+00:00",
+   "vu": "2026-12-23T02:20:46+00:00",
    "premiere": "2026-12-20T00:57:57+00:00"
   },
   {
@@ -913,7 +913,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-22T21:58:17+00:00",
+   "vu": "2026-12-23T02:20:46+00:00",
    "premiere": "2026-12-20T00:57:57+00:00"
   },
   {
@@ -970,7 +970,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-22T21:58:17+00:00",
+   "vu": "2026-12-23T02:20:46+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
