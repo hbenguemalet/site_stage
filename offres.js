@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "meilleures": [
   {
    "titre": "Stage – Assistant(e) post-production / Montage & Motion Design (H/F)",
@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-24T22:55:03+00:00",
+   "vu": "2026-12-25T03:07:07+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -455,7 +455,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-24T22:55:03+00:00",
+   "vu": "2026-12-25T03:07:07+00:00",
    "premiere": "2026-12-23T21:59:12+00:00"
   },
   {
@@ -493,7 +493,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-24T22:55:03+00:00",
+   "vu": "2026-12-25T03:07:07+00:00",
    "premiere": "2026-12-22T16:46:09+00:00"
   },
   {
@@ -702,7 +702,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-24T22:55:03+00:00",
+   "vu": "2026-12-25T03:07:07+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -723,7 +723,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-24T22:55:03+00:00",
+   "vu": "2026-12-25T03:07:07+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -746,6 +746,25 @@ window.STAGES = {
    "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
+   "titre": "Stage Assistant Community Manager",
+   "entreprise": "Marine Jacques EI",
+   "lieu": "Lille (59)",
+   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0BS8wzzzupC1QFx-CT9fQb0Cx2ijVSynvf_ODOqop_40i3sQJlsDIcgNLYJcerZTDshhIJV0j4JupNMd2p5kj0mWBtDKXUoHypfVt_ayiaiNb4P4Lhwu3x9T_Fz5WZrTxVlRnxqYCw_KCEUJAealQuGExpo7p03QlMHOELNJ4-rHlo-i5c3J2ZcLiLrMDpVmGIxDLdQF8pMlJ3Tu94_Aofxr_B-h4ubxgGRwRlfopRFgx3unQniIOYT77VnssNjCvuHoILJ4I3SsCTWNAJZOqVgfvyZtmcIcg2oqE_orvfxxAPF1w9K-nfR1TeWxS8AgNnSfHcwwCWJOJQnurTsUnYpdr-CZun8hciwfEuUY_3OkZz-V8c7TqPKMF2JYXn-2dDkbLG6_9DtVC_jB7sEj2hBnLpgTdQFOfcr5a2qHF7jePkwoDB-IXGFAyzLN2MkNbCf3fhkReDe2Pk8E9wADMo9YQbn46lYCFhIAgV_cJVjHmNCujmACkI3gCCkRe8B_OyZ98t7lcaybYwWlAuCwPMjd-Vqhg3tY3AE9KUrzqITrcaXOHk1X3KrNFZUltVzRqSpSxiiR6uuK4L_n2hGzKDYs2aB7BCh_Y3iBqQcXzvOxo027y17kNBTqxeFGxtxg-GmqC4gkdI6A-35wAmb127TjDe1_EcPdc8PSomxJ8po3mNq7zhW_HfK2LMKkB6Ju4ydtQfbb15n7jLVQVlP3E0pkRo2TssaE5YKPDs8k0yJ4MM-BExZyLoOIl8juchxf1NN7uDb8OLq1Q_QtYaexmnQjuQO6aZSNlc3FRlTjzndgtys1w9XwsQJtqSscQaqENTA-V0RMXNd1ESSEhtzULBkBjI99HI8RwSZhUdhFivRNvKkPQdUk34Grn-RJWD1aPWmFvdHnkPH4g%3D%3D&rm=2&xkcb=SoCm6_M2aPfaPrSDYp0HbzkdCdPP&jsa=7868&camk=aMELOn-zddMUJt9jNrpROQ%3D%3D&tmtk=1kafbldo6ga3o802&gdfvj=1&plid=indeed-jobalert&alid=6afefc3a81afae4fa90b8105&fvj=1&g1tAS=true",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-25T03:07:07+00:00",
+   "premiere": "2026-12-25T03:07:07+00:00"
+  },
+  {
    "titre": "Assistant Chef de projet Digital en stage F/H",
    "entreprise": "AUCHAN RETAIL SERVICES",
    "lieu": "Villeneuve-d'Ascq (59)",
@@ -761,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-24T22:55:03+00:00",
+   "vu": "2026-12-25T03:07:07+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -780,7 +799,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-24T22:55:03+00:00",
+   "vu": "2026-12-25T03:07:07+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -856,7 +875,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-24T22:55:03+00:00",
+   "vu": "2026-12-25T03:07:07+00:00",
    "premiere": "2026-12-20T00:57:57+00:00"
   },
   {
@@ -894,7 +913,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-24T22:55:03+00:00",
+   "vu": "2026-12-25T03:07:07+00:00",
    "premiere": "2026-12-20T00:57:57+00:00"
   },
   {
@@ -951,7 +970,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-24T22:55:03+00:00",
+   "vu": "2026-12-25T03:07:07+00:00",
    "premiere": "2026-12-18T18:54:53+00:00"
   },
   {
