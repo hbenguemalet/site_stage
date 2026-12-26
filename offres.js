@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "meilleures": [
   {
    "titre": "Stage – Assistant(e) post-production / Montage & Motion Design (H/F)",
@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-25T22:55:26+00:00",
+   "vu": "2026-12-26T03:00:12+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -436,7 +436,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-25T22:55:26+00:00",
+   "vu": "2026-12-26T03:00:12+00:00",
    "premiere": "2026-12-23T21:59:12+00:00"
   },
   {
@@ -474,7 +474,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-25T22:55:26+00:00",
+   "vu": "2026-12-26T03:00:12+00:00",
    "premiere": "2026-12-22T16:46:09+00:00"
   },
   {
@@ -664,7 +664,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-25T22:55:26+00:00",
+   "vu": "2026-12-26T03:00:12+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -685,7 +685,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-25T22:55:26+00:00",
+   "vu": "2026-12-26T03:00:12+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -706,6 +706,25 @@ window.STAGES = {
    "score": 40,
    "vu": "2026-12-09T05:46:22+00:00",
    "premiere": "2026-12-08T20:27:43+00:00"
+  },
+  {
+   "titre": "Stage Assistant Community Manager",
+   "entreprise": "Marine Jacques EI",
+   "lieu": "Lille (59)",
+   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0BS8wzzzupC1QFx-CT9fQb0Cx2ijVSynvf_ODOqop_40i3sQJlsDIcgNLYJcerZTDshhIJV0j4JupNMd2p5kj0mWBtDKXUoHypfVt_ayiaiNb4P4Lhwu3x9T_Fz5WZrTxVlRnxqYCw_KCEUJAealQuGExpo7p03QlMHOELNJ4-rHlo-i5c3J2ZcLiLrMDpVmGIxDLdQF8pMlJ3Tu94_Aofxr_B-h4ubxgH2xokjgEcS3JtcAMcUmf-kzslvO8MJRgOqFMUBDUkVZBFlD8k5qo84xU1FAHt3CyowNhepX3aDBP72Bkeg3-4GY8CELI-kvhSMDywMgn7g9JckNwjjF0qjeqb725m72x8AOafV48dOpu8yxURWmerK8RoskYQsTe4Rgctn2o4vpJD8dNmCcZUo8j_Xz9A16pqsih0cy6J9rzJWx6T_7c8fhvAyqHW69xLYQxlsboR0F8xxuz-WQ9WaGFnGQJP_ckIKz-yDDjwK0v_zX-QhJDWYEbv1BXCz2MzDj7Ac5tsv9ezS1weZC9cyNxjPyCxJ0ulMdweYzu91DyYqm5w_lysz9q7XzTqqO1Mn9IpdufslZs1_R3I6WzZ4yjvPnCmVoJOfkYcjUctZBTZwPMSaqzMKn-r_TgorKV0uXH5ADUZdpHyZv5FtecLapQEDhT9LHyilY-MDaNZvt-urWLAvjCLtJHpHEYmN1goGY_KOgbSrju0r763-WqdvD3pXWW9s3gYqcT6kb2pHS7pxos5wFAIVVC8QbVTqo2zlUY32AmZOJvd-yqsZ-4Fmfd0p8MKlHIaKxvd13BSg_S1A_4YuUlOwYKT3rCq6HgJiUKAXjmUqqrzcIarppJeKilQkB5uGOLFMxVeU04CzBzP_omp1vCK1qrrjOBBY9hs%3D&rm=2&xkcb=SoDM6_M2aSMOZJxmFZ0KbzkdCdPP&jsa=4633&camk=aMELOn-zddMUJt9jNrpROQ%3D%3D&tmtk=1kai20ap0ga3o800&gdfvj=1&plid=indeed-jobalert&alid=6afefc3a81afae4fa90b8105&fvj=1&g1tAS=true",
+   "etoile": false,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 30,
+   "vu": "2026-12-26T03:00:12+00:00",
+   "premiere": "2026-12-26T03:00:12+00:00"
   },
   {
    "titre": "Stage Assistant Community Manager",
@@ -742,7 +761,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-25T22:55:26+00:00",
+   "vu": "2026-12-26T03:00:12+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -761,7 +780,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-25T22:55:26+00:00",
+   "vu": "2026-12-26T03:00:12+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
