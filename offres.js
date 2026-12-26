@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 80,
-   "vu": "2026-12-26T16:25:12+00:00",
+   "vu": "2026-12-26T20:54:05+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -191,25 +191,6 @@ window.STAGES = {
    "score": 80,
    "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-11-30T22:36:29+00:00"
-  },
-  {
-   "titre": "Stagiaire content creator & motion design",
-   "entreprise": "Le Fridge Comedy Club",
-   "lieu": "Paris 2e (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=ad086b757f7a1be6",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 80,
-   "vu": "2026-12-05T17:59:21+00:00",
-   "premiere": "2026-11-26T23:54:46+00:00"
   },
   {
    "titre": "Practicante diseño de interiores / Design Intern",
@@ -402,25 +383,6 @@ window.STAGES = {
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
-   "titre": "Stage - Graphiste (6 mois)",
-   "entreprise": "Paris Habitat",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=aec44bff56111f3b",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 75,
-   "vu": "2026-12-05T17:59:21+00:00",
-   "premiere": "2026-12-03T13:26:34+00:00"
-  },
-  {
    "titre": "Stage – Création & décoration sur céramique / Service en café PARIS",
    "entreprise": "CERAMICAFE GENEVIEVE",
    "lieu": "Paris 11e (75)",
@@ -436,7 +398,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-26T16:25:12+00:00",
+   "vu": "2026-12-26T20:54:05+00:00",
    "premiere": "2026-12-23T21:59:12+00:00"
   },
   {
@@ -474,7 +436,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-26T16:25:12+00:00",
+   "vu": "2026-12-26T20:54:05+00:00",
    "premiere": "2026-12-22T16:46:09+00:00"
   },
   {
@@ -611,25 +573,6 @@ window.STAGES = {
    "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
-   "titre": "Stagiaire - Monteur·euse vidéo esport (H/F)",
-   "entreprise": "BOLD HOUSE",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=049ad8da3b0acffe",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 60,
-   "vu": "2026-12-05T17:59:21+00:00",
-   "premiere": "2026-12-03T13:26:34+00:00"
-  },
-  {
    "titre": "Social Media & Creative Intern (x/f/m)",
    "entreprise": "Doctolib",
    "lieu": "Milan",
@@ -664,7 +607,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-26T16:25:12+00:00",
+   "vu": "2026-12-26T20:54:05+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -685,7 +628,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-26T16:25:12+00:00",
+   "vu": "2026-12-26T20:54:05+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -723,7 +666,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-26T16:25:12+00:00",
+   "vu": "2026-12-26T20:54:05+00:00",
    "premiere": "2026-12-26T03:00:12+00:00"
   },
   {
@@ -761,7 +704,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-26T16:25:12+00:00",
+   "vu": "2026-12-26T20:54:05+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
@@ -780,7 +723,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 30,
-   "vu": "2026-12-26T16:25:12+00:00",
+   "vu": "2026-12-26T20:54:05+00:00",
    "premiere": "2026-12-22T21:58:17+00:00"
   },
   {
