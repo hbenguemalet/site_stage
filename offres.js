@@ -398,7 +398,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-27T19:47:47+00:00",
+   "vu": "2026-12-27T23:53:48+00:00",
    "premiere": "2026-12-23T21:59:12+00:00"
   },
   {
@@ -436,7 +436,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-27T19:47:47+00:00",
+   "vu": "2026-12-27T23:53:48+00:00",
    "premiere": "2026-12-22T16:46:09+00:00"
   },
   {
@@ -607,7 +607,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-27T19:47:47+00:00",
+   "vu": "2026-12-27T23:53:48+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -628,7 +628,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-27T19:47:47+00:00",
+   "vu": "2026-12-27T23:53:48+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -1086,44 +1086,6 @@ window.STAGES = {
    "score": 30,
    "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
-  },
-  {
-   "titre": "STAGE Assistant Marketing Digital H/F",
-   "entreprise": "COM' DES ENFANTS",
-   "lieu": "Marcq-en-Barœul (59)",
-   "url": "https://fr.indeed.com/viewjob?jk=42388eb57593d00e",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-12-06T23:22:58+00:00",
-   "premiere": "2026-12-05T00:58:38+00:00"
-  },
-  {
-   "titre": "Stagiaire Community Manager",
-   "entreprise": "Angie",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=2c67bbbd0ccc2e92",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-12-06T23:22:58+00:00",
-   "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
    "titre": "Chargé(e) de communication 360° Stage 6 mois",
