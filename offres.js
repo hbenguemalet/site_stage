@@ -3,6 +3,25 @@ window.STAGES = {
  "date": "2026-12-28",
  "meilleures": [
   {
+   "titre": "Stage Graphiste - Plénitude Arena - Restauration Grand Public / Événementiel (F/H)",
+   "entreprise": "TOPIVO RESTAURATION",
+   "lieu": "Nanterre (92)",
+   "url": "https://fr.indeed.com/viewjob?jk=4ab08c242b35b136",
+   "etoile": true,
+   "salaire": "",
+   "site": "Indeed",
+   "pourquoi": [],
+   "note": null,
+   "infos": [
+    "Début : non précisé",
+    "Rythme : non précisé",
+    "Durée : non précisée"
+   ],
+   "score": 85,
+   "vu": "2026-12-28T17:49:53+00:00",
+   "premiere": "2026-12-28T17:49:53+00:00"
+  },
+  {
    "titre": "Stage – Assistant(e) post-production / Montage & Motion Design (H/F)",
    "entreprise": "WMH Project",
    "lieu": "Courbevoie (92)",
@@ -398,7 +417,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 65,
-   "vu": "2026-12-28T06:33:12+00:00",
+   "vu": "2026-12-28T17:49:53+00:00",
    "premiere": "2026-12-23T21:59:12+00:00"
   },
   {
@@ -436,7 +455,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-28T06:33:12+00:00",
+   "vu": "2026-12-28T17:49:53+00:00",
    "premiere": "2026-12-22T16:46:09+00:00"
   },
   {
@@ -607,7 +626,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-28T06:33:12+00:00",
+   "vu": "2026-12-28T17:49:53+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -628,7 +647,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-28T06:33:12+00:00",
+   "vu": "2026-12-28T17:49:53+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
