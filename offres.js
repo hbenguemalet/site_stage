@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 85,
-   "vu": "2026-12-30T15:10:36+00:00",
+   "vu": "2026-12-30T21:24:15+00:00",
    "premiere": "2026-12-28T17:49:53+00:00"
   },
   {
@@ -134,25 +134,6 @@ window.STAGES = {
    "score": 80,
    "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-10T09:38:06+00:00"
-  },
-  {
-   "titre": "Graphiste Designer H/F - Stage début 2027",
-   "entreprise": "Marquetis & CO",
-   "lieu": "Levallois-Perret (92)",
-   "url": "https://fr.indeed.com/pagead/clk/dl?mo=r&ad=-6NYlbfkN0AOj3TCpktxYnlO9q-4H5ObZXU9NxiEaKV296Gyp8tsYcCHEFxLbhzpXmTM21NG8sqctfNCPmEYc1BebLP3yMCP4WbHZZD2-N2opiST7SavPRMZBczTAEVQ1_-RXJPD1NCI44bjzWIg5Rp99omsJ2pZUSsABjhMz0VqMuI5APdnRq3Y7ccaF6lRqtRFhZfmZLd7POXaDfNN3c8LtGQYPZWlCqhz8KX52xrKhVDWAm4FUltNXpMBWBRdKBYNoaZcSq1jzYN1104QVVeYGMlzqc4wysiiyLsOX3qWWvkWMSAtbr6jCZTWAtlW4iBOXnprj1FuxqsWGJcyFxLVHkIiaBLQJEQuj4BJbG3G3RHKbAiYMOIyo2ucnBm1yo4Bej7OeVAyxwmPIETOa9pw5oZVwkBI2dyUPSs_NGWa9oCajQRZJ32KDb1VjEmOi4nz1j14QJDORzMISaqqIxRw1O30k6XW7Yp8GEtClC2x1ZuV7iMk6mtCGMTwU4Np3CfRgbsN8RWbaoygOzD5jJqiDPwB9Zp5fuhXy6ARNZFu5haEU0TAks17K2leGacjDBzNnN2J-hRH2jaVH3-8B0ejbHeEF6N8au7-60x9COh1hHaNDPo8TT7D8rEO_h8hFY91fCdYfC8S3h4SLfYAnLm6ZmKN2KmaxOovLg1xNVQlmzHIHig1_yWPC9UT9CC0wKEaXmacuXUp2R7i-kNsxXu5ahabWjNu4YaU4pbr-YSY_F81I4A_1Iol3g06c5ojyhVTtpKYN73N2g6WhroaYNblcr23YcoVCIxDJqzgSW7G9ZIq3J7c4wqzYEZG_UEUYSqVDz1LnjMIBdOGN6Hzkwhb-jSLaaukmwYTfiENMzlbho_FCGYtqHyCHlzilLBiX-uCayhOtu8%3D&rm=2&xkcb=SoCU6_M2bmeHvdRQsh0KbzkdCdPP&jsa=1296&camk=aMELOn-zddME-MtG5x2OAw%3D%3D&tmtk=1k96b22hrieol803&gdfvj=1&plid=indeed-jobalert&alid=6afefc2704a2d14154c9adf8&fvj=1&g1tAS=true",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : 2027",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 80,
-   "vu": "2026-12-09T20:58:56+00:00",
-   "premiere": "2026-12-09T05:46:22+00:00"
   },
   {
    "titre": "Graphiste / Assistant designer graphique en stage F/H",
@@ -569,7 +550,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-30T15:10:36+00:00",
+   "vu": "2026-12-30T21:24:15+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -590,7 +571,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-30T15:10:36+00:00",
+   "vu": "2026-12-30T21:24:15+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -1029,25 +1010,6 @@ window.STAGES = {
    "score": 30,
    "vu": "2026-12-10T09:38:06+00:00",
    "premiere": "2026-12-05T00:58:38+00:00"
-  },
-  {
-   "titre": "Chargé(e) de communication 360° Stage 6 mois",
-   "entreprise": "Association Delta 7",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=8df1615089a54f57",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-12-09T20:58:56+00:00",
-   "premiere": "2026-12-04T08:37:56+00:00"
   }
  ],
  "liens": [
