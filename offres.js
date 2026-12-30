@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "meilleures": [
   {
    "titre": "Stage Graphiste - Plénitude Arena - Restauration Grand Public / Événementiel (F/H)",
@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 85,
-   "vu": "2026-12-29T23:38:44+00:00",
+   "vu": "2026-12-30T06:26:28+00:00",
    "premiere": "2026-12-28T17:49:53+00:00"
   },
   {
@@ -569,7 +569,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2026-12-29T23:38:44+00:00",
+   "vu": "2026-12-30T06:26:28+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -590,27 +590,8 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2026-12-29T23:38:44+00:00",
+   "vu": "2026-12-30T06:26:28+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
-  },
-  {
-   "titre": "CTO Founder Associate - internship",
-   "entreprise": "Alan",
-   "lieu": "Paris, France",
-   "url": "https://jobs.ashbyhq.com/alan/d457e0f1-2418-4759-b4ed-e41fdff50bf0",
-   "etoile": false,
-   "salaire": "",
-   "site": "Ashby",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 40,
-   "vu": "2026-12-09T05:46:22+00:00",
-   "premiere": "2026-12-08T20:27:43+00:00"
   },
   {
    "titre": "Stage Assistant Community Manager",
