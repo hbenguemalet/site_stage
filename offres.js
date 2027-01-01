@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 85,
-   "vu": "2027-01-01T17:25:43+00:00",
+   "vu": "2027-01-01T23:37:50+00:00",
    "premiere": "2026-12-28T17:49:53+00:00"
   },
   {
@@ -248,25 +248,6 @@ window.STAGES = {
    "score": 75,
    "vu": "2026-12-13T17:42:49+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
-  },
-  {
-   "titre": "STAGE ASSISTANT(E) GRAPHISTE - 3 à 6 MOIS (H/F)",
-   "entreprise": "Lesaffre",
-   "lieu": "Marcq-en-Barœul (59)",
-   "url": "https://fr.indeed.com/viewjob?jk=80bfdde1425feff2",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 75,
-   "vu": "2026-12-11T20:53:37+00:00",
-   "premiere": "2026-12-07T21:54:04+00:00"
   },
   {
    "titre": "Stage Web Designer – Sites & Interfaces (H/F)",
@@ -512,7 +493,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T17:25:43+00:00",
+   "vu": "2027-01-01T23:37:50+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -533,7 +514,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T17:25:43+00:00",
+   "vu": "2027-01-01T23:37:50+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
