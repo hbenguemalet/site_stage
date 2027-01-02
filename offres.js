@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 85,
-   "vu": "2027-01-02T06:14:35+00:00",
+   "vu": "2027-01-02T13:49:22+00:00",
    "premiere": "2026-12-28T17:49:53+00:00"
   },
   {
@@ -250,25 +250,6 @@ window.STAGES = {
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
-   "titre": "Stage Web Designer – Sites & Interfaces (H/F)",
-   "entreprise": "p4w",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=250e60459f945d02",
-   "etoile": true,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 75,
-   "vu": "2026-12-12T11:06:31+00:00",
-   "premiere": "2026-12-04T08:37:56+00:00"
-  },
-  {
    "titre": "Stage – Création & décoration sur céramique / Service en café PARIS",
    "entreprise": "CERAMICAFE GENEVIEVE",
    "lieu": "Paris 11e (75)",
@@ -286,25 +267,6 @@ window.STAGES = {
    "score": 65,
    "vu": "2026-12-29T23:38:44+00:00",
    "premiere": "2026-12-23T21:59:12+00:00"
-  },
-  {
-   "titre": "Stage Montage vidéo & Création de contenus (H/F)",
-   "entreprise": "Catchapa",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=584c3cc845aa807d",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 65,
-   "vu": "2026-12-12T11:06:31+00:00",
-   "premiere": "2026-12-04T08:37:56+00:00"
   },
   {
    "titre": "Assistant Editorial Marketing & Partnership - Stage (F/H/N)",
@@ -493,7 +455,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-02T06:14:35+00:00",
+   "vu": "2027-01-02T13:49:22+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -514,7 +476,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-02T06:14:35+00:00",
+   "vu": "2027-01-02T13:49:22+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
@@ -820,82 +782,6 @@ window.STAGES = {
    "score": 30,
    "vu": "2026-12-21T18:57:28+00:00",
    "premiere": "2026-12-17T21:13:57+00:00"
-  },
-  {
-   "titre": "Stage Assistant(e) Chef(fe) de projets Éolien",
-   "entreprise": "ESCOFI",
-   "lieu": "Villeneuve-d'Ascq (59)",
-   "url": "https://fr.indeed.com/viewjob?jk=1cfb7cd689538e7a",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-12-12T11:06:31+00:00",
-   "premiere": "2026-12-09T20:58:56+00:00"
-  },
-  {
-   "titre": "Assistant Marketplace stage 6mois F/H",
-   "entreprise": "AUCHAN RETAIL SERVICES",
-   "lieu": "Villeneuve-d'Ascq (59)",
-   "url": "https://fr.indeed.com/viewjob?jk=d6fef69a66ce03b7",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-12-12T11:06:31+00:00",
-   "premiere": "2026-12-08T20:27:43+00:00"
-  },
-  {
-   "titre": "Stage — Assistant·e Marketing & Communication",
-   "entreprise": "HUGY",
-   "lieu": "Paris (75)",
-   "url": "https://fr.indeed.com/viewjob?jk=ca70f8affff6f4fd",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-12-12T11:06:31+00:00",
-   "premiere": "2026-12-08T20:27:43+00:00"
-  },
-  {
-   "titre": "Stage Assistant.e Communication (+Production)",
-   "entreprise": "AU REVOIR CHARLIE - Audio Agency",
-   "lieu": "Levallois-Perret (92)",
-   "url": "https://fr.indeed.com/viewjob?jk=4dcf6b0792b6d1dc",
-   "etoile": false,
-   "salaire": "",
-   "site": "Indeed",
-   "pourquoi": [],
-   "note": null,
-   "infos": [
-    "Début : non précisé",
-    "Rythme : non précisé",
-    "Durée : non précisée"
-   ],
-   "score": 30,
-   "vu": "2026-12-12T11:06:31+00:00",
-   "premiere": "2026-12-08T20:27:43+00:00"
   }
  ],
  "liens": [
