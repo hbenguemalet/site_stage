@@ -1,6 +1,6 @@
 /* Généré par le bot d'offres (profil stage-design) — ne pas modifier à la main. */
 window.STAGES = {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "meilleures": [
   {
    "titre": "Stage Graphiste - Plénitude Arena - Restauration Grand Public / Événementiel (F/H)",
@@ -18,7 +18,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 85,
-   "vu": "2027-01-01T23:37:50+00:00",
+   "vu": "2027-01-02T06:14:35+00:00",
    "premiere": "2026-12-28T17:49:53+00:00"
   },
   {
@@ -493,7 +493,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 60,
-   "vu": "2027-01-01T23:37:50+00:00",
+   "vu": "2027-01-02T06:14:35+00:00",
    "premiere": "2026-11-18T21:47:49+00:00"
   }
  ],
@@ -514,7 +514,7 @@ window.STAGES = {
     "Durée : non précisée"
    ],
    "score": 40,
-   "vu": "2027-01-01T23:37:50+00:00",
+   "vu": "2027-01-02T06:14:35+00:00",
    "premiere": "2026-12-09T20:58:56+00:00"
   },
   {
